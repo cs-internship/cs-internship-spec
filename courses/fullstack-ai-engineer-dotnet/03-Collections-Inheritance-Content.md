@@ -56,7 +56,7 @@ Organize data with C# collections and model type hierarchies with inheritance. T
    - **Submission:**
      - Verified content pack and edit record.
 9. **Add a Styled Minimal API Slice (Part A)** <!-- bc: 02-T2-a -->
-   - **Goal:** Introduce visual styling in the portfolio application.
+   - **Goal:** Introduce visual styling in your own project.
    - **Deliverable:** A styled product page.
    - **Requirements:**
      - Add a stylesheet that demonstrates selectors, spacing, typography, borders, and box sizing.

@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-05 AI-06 AI-07 AI-08 -->
 
-Learn how the C# type system and generics shape your code, and practice debugging it. In parallel, learn how to learn and research with AI: compare guided study with direct answers, build a source-grounded notebook, run the same question through two deep-research tools, and verify the claims before you use them to scope the next feature of your portfolio application.
+Learn how the C# type system and generics shape your code, and practice debugging it. In parallel, learn how to learn and research with AI: compare guided study with direct answers, build a source-grounded notebook, run the same question through two deep-research tools, and verify the claims before you use them to scope the next feature of your own project.
 
 ### Study Items  <!-- omit in toc -->
 

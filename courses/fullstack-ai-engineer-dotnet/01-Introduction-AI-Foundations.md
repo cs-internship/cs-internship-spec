@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-01 AI-02 AI-03 WEB-01 -->
 
-In this step, you will write your first C# programs, use Git to track your work, and host your code on GitHub. You will learn how generative AI works, where it fails, and why a person stays responsible for its results. You will also start the course project: a single product you build step by step throughout the program and later show in your portfolio. You will choose its product domain and publish a semantic HTML page that presents the idea.
+In this step, you will write your first C# programs, use Git to track your work, and host your code on GitHub. You will learn how generative AI works, where it fails, and why a person stays responsible for its results. You will also start your own project: an application you choose and build step by step throughout the program, and later show in your portfolio. You will choose its product domain and publish a semantic HTML page that presents the idea.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -57,7 +57,7 @@ In this step, you will write your first C# programs, use Git to track your work,
       - [ ] Each check records who owns the final decision and whether the model output is used, corrected, or rejected.
     - **Submission:**
       - `docs/ai-foundations.md`.
-10. **Start the Course Project (Part A)** <!-- bc: 01-T2-a -->
+10. **Start Your Own Project (Part A)** <!-- bc: 01-T2-a -->
     - **Goal:** Create the first vertical slice of the product.
     - **Deliverable:** A repository containing a semantic HTML product page.
     - **Requirements:**

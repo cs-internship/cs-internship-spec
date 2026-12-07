@@ -17,7 +17,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
 ### Tasks  <!-- omit in toc -->
 
 1. **Complete the Capstone Release** <!-- bc: 13-T1 -->
-   - **Goal:** Produce a stable, reviewable release of the integrated portfolio application.
+   - **Goal:** Produce a stable, reviewable release of the integrated your own project.
    - **Deliverable:** Versioned source code, release notes, deployment instructions, architecture documentation, database setup, automated checks, and a known-limitations list.
    - **Requirements:**
      - Remove unfinished required paths or mark them clearly as excluded from the release.

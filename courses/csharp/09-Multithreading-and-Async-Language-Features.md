@@ -15,7 +15,6 @@
 3. [Improve App Responsiveness: A Guide to C# Async/Await](https://www.youtube.com/watch?v=2moh18sh5p4)
 4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 491.
 5.Exercism :
-. Bank Account 
 . Parallel Letter Frequency 
 6. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
 7. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  

@@ -21,10 +21,10 @@ Learn how the C# type system and generics shape your code, and practice debuggin
 
 #### General AI
 
-1. Use Gemini text, file, image, model-selection, temporary-chat, Canvas, Guided Learning, and Deep Research features, then record which feature fits each learning or productivity goal ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs))
+1. Explore the text, file, image, model-selection, temporary-chat, canvas or workspace, guided-learning(StudyMode), and deep-research capabilities available in AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports. ([How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw))
 2. Conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check, then compare it with direct-answer chat using the same learning goal and criteria ([Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 3. Build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material ([Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), [Product Guide](https://support.google.com/gemininotebook/answer/16164461?hl=en))
-4. Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs), [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research), [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+4. Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks ([Gemini DeepResearch 10:33](https://youtu.be/-_FizlRlfYs?t=633&si=gFXuqBNg9tzEcHpl), [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research), [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 ### Tasks  <!-- omit in toc -->
 
@@ -51,23 +51,23 @@ Learn how the C# type system and generics shape your code, and practice debuggin
        - `Library`: A class containing a generic method to add items to a collection.
        - `LibraryManager`: The main class to manage library items and demonstrate the use of generic collections.
 9. **Produce a Source-Grounded Feature Brief** <!-- bc: 03-T1 -->
-   - **Goal:** Use research evidence to choose and scope the next product feature.
-   - **Deliverable:** `docs/feature-research.md`, a Gemini feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
-   - **Requirements:**
-     - Use a source-grounded notebook with organized sources and explicit notebook instructions, plus two deep-research tools.
-     - Verify at least five important claims against original sources.
-     - Include one Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check.
-     - Record which Gemini features were used, which were rejected, and why each selected interaction fit the learning goal.
-     - If a named tool is unavailable, document the limitation and use a technical mentor-approved equivalent with the same evidence requirements.
-   - **Acceptance criteria:**
-     - [ ] Every central claim has a traceable source.
-     - [ ] The recommendation distinguishes evidence from inference.
-     - [ ] The brief records at least one limitation or unresolved question.
-     - [ ] The notebook exposes citations that resolve to its original sources.
-     - [ ] The Study Mode comparison distinguishes guided learning from direct-answer behavior.
-   - **Submission:**
-     - `docs/feature-research.md`, Gemini feature-selection log, Study Mode comparison, and notebook link or export.
-   - **Tip:** You can use this step's C# topic, such as generics, as the learning goal of the Study Mode session.
+- **Goal:** Use research evidence to choose and scope the next product feature.
+- **Deliverable:** `docs/feature-research.md`, an AI tool feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
+- **Requirements:**
+  - Use a source-grounded notebook with organized sources and explicit notebook instructions, plus two deep-research tools.
+  - Verify at least five important claims against original sources.
+  - Include one Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check.
+  - Record which AI tool features were used, which were rejected, and why each selected interaction fit the learning goal.
+  - If a named tool is unavailable, document the limitation and use a technical mentor-approved equivalent with the same evidence requirements.
+- **Acceptance criteria:**
+  - [ ] Every central claim has a traceable source.
+  - [ ] The recommendation distinguishes evidence from inference.
+  - [ ] The brief records at least one limitation or unresolved question.
+  - [ ] The notebook exposes citations that resolve to its original sources.
+  - [ ] The Study Mode comparison distinguishes guided learning from direct-answer behavior.
+- **Submission:**
+  - `docs/feature-research.md`, AI tool feature-selection log, Study Mode comparison, and notebook link or export.
+- **Tip:** You can use this step's C# topic, such as generics, as the learning goal of the Study Mode session.
 10. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
 11. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
     For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).

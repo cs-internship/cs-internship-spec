@@ -16,7 +16,7 @@ Organize data with C# collections and model type hierarchies with inheritance. T
 
 #### General AI
 
-1. Use Gemini files, Canvas, and a reusable Gem to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [Gemini Gems](https://support.google.com/gemini/answer/15236321?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+1. Use Gemini files, Canvas, and a reusable Gem to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://youtu.be/-_FizlRlfYs?t=713&si=v6Bm7B3rCTqUV_CD), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [a reusable Gemini Skill](https://support.google.com/gemini/answer/17094296?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 #### Frontend
 

@@ -12,8 +12,8 @@
 3. LinqPad exercises
 4. Exercism:
   - ETL
-  -  Grade School
-  -  Yacht
+  - Grade School
+  - Yacht
   
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 357.
 6. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.

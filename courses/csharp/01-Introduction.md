@@ -27,7 +27,7 @@
         - Leap  
         - RNA Transcription  
         - Gigaseconds
-        _ interest-is-interesting
+        - interest-is-interesting
   8. Search about *bubble sort* algorithm. Write a program that has a method that receives a list of numbers and returns a sorted equivalent list. The method should be the bubble sort algorithm.
   9. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
   10. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  

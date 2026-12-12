@@ -21,10 +21,10 @@
     - Resistor Color
     - Nucleotide Count
     - Robot Name
-        - Parsing Log Files
-        -Squeaky Clean
-         - Roll the Die
-        -International Calling Connoisseur
+    - Parsing Log Files
+    - Squeaky Clean
+    - Roll the Die
+    -International Calling Connoisseur
  6. **Mini Project - Task Management System**  
     - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
  7. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.

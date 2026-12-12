@@ -20,9 +20,9 @@
  6. Pass these exercises at exercism.io:
     - Allergies
     - Clock
-        -Instruments of Texas
-    -Calculator Conundrum
-     -Wizards and Warriors 2
+    - Instruments of Texas
+    - Calculator Conundrum
+    - Wizards and Warriors 2
  7. Project: Calculator Console Application
     - Create a console application that performs basic arithmetic operations (addition, subtraction, multiplication, and division) on two numbers entered by the user.
       - The application should prompt the user to enter two numbers.

@@ -15,11 +15,11 @@
   3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 202.
   4. Pass these at exercism.io:
         - Circular Buffer
-         - Tim from Marketing
-         - Weighing Machine
-         -  Remote Control Competition
-         -  Wizards and Warriors
-         - Secure Munchester United
+        - Tim from Marketing
+        - Weighing Machine
+        -  Remote Control Competition
+        -  Wizards and Warriors
+        - Secure Munchester United
   5. Project: Create a simple library system to store and manage different types of library items (e.g., books, magazines, DVDs). (This project will help you understand and work with generics in C#)
       - Your project should have the following components:
           - `LibraryItem<T>`: A generic class representing an item in the library.

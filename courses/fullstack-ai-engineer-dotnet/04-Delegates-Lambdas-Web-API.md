@@ -28,7 +28,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
 1. As part of the **Mentor Training** path, watch the **first** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1O__WMdInuPReT-vxaCvBZXLIboJJxbzq?usp=share_link). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **second** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1y_mkcHY05rmvsItvC8jFw5ly8tdiEvsC?usp=share_link). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 244.
-4. **Start the Portfolio Application (Part B)** <!-- bc: 01-T2-b -->
+4. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->
    - **Goal:** Complete the first vertical slice of the product with a running backend.
    - **Deliverable:** A running ASP.NET Core application and an information endpoint in the portfolio repository.
    - **Requirements:**
@@ -63,7 +63,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
    - **Submission:**
      - `docs/prompt-lab.md` with redacted response captures or transcripts and shared-context evidence for both assistant runs.
 6. **Add a Styled Minimal API Slice (Part B)** <!-- bc: 02-T2-b -->
-   - **Goal:** Introduce request processing and JSON behavior in the portfolio application.
+   - **Goal:** Introduce request processing and JSON behavior in your own project.
    - **Deliverable:** Custom request-logging middleware with a predicted-versus-observed trace and in-memory Minimal API endpoints for one product resource.
    - **Requirements:**
      - Add list, details, and create endpoints for the selected resource.

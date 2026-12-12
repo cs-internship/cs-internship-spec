@@ -13,7 +13,9 @@
 
 1. As part of the **Mentor Training** path, watch the **seventh** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/16fch6aIfZL1laupMDYruy3HjmxV8WA-p). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md). 
 2. As part of the **Mentor Training** path, watch the **eighth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1REyXmFfCWTDpCrsbNoJojHjH9ZQEXzqx). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).  
-
+3. Exercism: 
+Object Relational Mapping 
+Orm in One Go 
 4. Look for some famous memory leak inspection tools. Name them and a little comparison of their features.
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 418.
 6. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 2 Technical Assistant.

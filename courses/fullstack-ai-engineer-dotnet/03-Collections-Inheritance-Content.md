@@ -16,7 +16,7 @@ Organize data with C# collections and model type hierarchies with inheritance. T
 
 #### General AI
 
-1. Use Gemini files, Canvas, and a reusable Gem to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://www.youtube.com/watch?v=-_FizlRlfYs), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [Gemini Gems](https://support.google.com/gemini/answer/15236321?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+1. Use Gemini files, Canvas, and a reusable Skill to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits ([Gemini Practical Course](https://youtu.be/-_FizlRlfYs?t=713), [Gemini Canvas](https://support.google.com/gemini/answer/16047321?hl=en), [a reusable Gemini Skill](https://support.google.com/gemini/answer/17094296?hl=en), [Gemini source links](https://support.google.com/gemini/answer/14143489?co=GENIE.Platform%3DDesktop&hl=en), [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 #### Frontend
 
@@ -56,7 +56,7 @@ Organize data with C# collections and model type hierarchies with inheritance. T
    - **Submission:**
      - Verified content pack and edit record.
 9. **Add a Styled Minimal API Slice (Part A)** <!-- bc: 02-T2-a -->
-   - **Goal:** Introduce visual styling in the portfolio application.
+   - **Goal:** Introduce visual styling in your own project.
    - **Deliverable:** A styled product page.
    - **Requirements:**
      - Add a stylesheet that demonstrates selectors, spacing, typography, borders, and box sizing.

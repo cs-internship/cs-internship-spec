@@ -6,6 +6,14 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
 
 ### Study Items  <!-- omit in toc -->
 
+#### C# Language
+
+1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 16: Multithreading
+2. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 17: Asynchronous Language Features
+3. [Asynchronous programming with async and await](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)
+4. [C# Lock Multithreading/Tasks](https://www.youtube.com/watch?v=Y8Go3c-brcg)
+5. [Thread Synchronization in C#](https://www.youtube.com/watch?v=5Zv8fF-KPrE)
+
 #### General AI
 
 1. Create a presentation from verified sources with an audience goal, story outline, accessible visuals, speaker notes, fact-checking, and rehearsal ([Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), [Presentations with Microsoft 365 Copilot](https://www.youtube.com/watch?v=ioV4kREDrso), [Prepare a presentation with Copilot](https://support.microsoft.com/en-us/office/prepare-your-presentation-with-copilot-for-microsoft-365-7f06429e-c0c2-4819-8119-b519ad599796), [Make PowerPoint presentations accessible](https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities), [Rehearse with Speaker Coach](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach))
@@ -32,8 +40,11 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
 
 1. As part of the **Mentor Training** path, watch the **eleventh** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1MnqRETVZgXRqUUYlCsiEs1SNUVSTkgyV). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **twelfth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1rF1CBqvjDmeV4_AW1HH1BCxsPZdbFz9L). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 388.
-4. **Present the Product Story** <!-- bc: 08-T1 -->
+3. [Improve App Responsiveness: A Guide to C# Async/Await](https://www.youtube.com/watch?v=2moh18sh5p4)
+4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 491.
+5. Exercism :
+   - Parallel Letter Frequency 
+5. **Present the Product Story** <!-- bc: 08-T1 -->
    - **Goal:** Explain the product problem, evidence, current solution, risks, and next milestone to a defined audience.
    - **Deliverable:** A concise slide deck, speaker notes, source list, fact-check record, accessibility check, and rehearsal notes.
    - **Requirements:**
@@ -46,7 +57,7 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
      - [ ] Rehearsal notes identify and resolve at least two clarity problems.
    - **Submission:**
      - Presentation package and rehearsal notes.
-5. **Build a Validated and Observable Editing Flow** <!-- bc: 08-T2 -->
+6. **Build a Validated and Observable Editing Flow** <!-- bc: 08-T2 -->
    - **Goal:** Make data changes safe for users and diagnosable for developers.
    - **Deliverable:** Blazor create or edit form, custom validation, unsaved-change feedback, structured server logs, and a diagnosed failure note.
    - **Requirements:**
@@ -62,7 +73,7 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
    - **Submission:**
      - Form validation and logging evidence.
      - Copilot work log and reviewed diff.
-6. **Add the First AI Capability** <!-- bc: 08-T3 -->
+7. **Add the First AI Capability** <!-- bc: 08-T3 -->
    - **Goal:** Integrate a bounded generative feature without coupling the application to one provider.
    - **Deliverable:** An injected AI service, configuration, API endpoint or application service, reviewed output, and non-AI fallback.
    - **Requirements:**
@@ -77,8 +88,8 @@ Add trustworthy data entry, structured diagnostics, and the first provider-neutr
      - [ ] The feature has at least three recorded evaluation cases.
    - **Submission:**
      - AI feature evaluation cases and configuration instructions.
-7. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 3 Technical Assistant.
-8. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-9. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+8. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 3 Technical Assistant.
+9. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+10. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-10. Hold your live presentation on LinkedIn.
+11. Hold your live presentation on LinkedIn.

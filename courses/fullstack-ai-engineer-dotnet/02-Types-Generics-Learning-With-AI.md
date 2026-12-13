@@ -8,16 +8,12 @@ Learn how the C# type system and generics shape your code, and practice debuggin
 
 #### C# Language
 
-1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 3 : Types
-2. [What is debugging?](https://learn.microsoft.com/en-us/visualstudio/debugger/what-is-debugging?view=vs-2022)
-3. [Tutorial: Learn to debug C# code using Visual Studio](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-debugger?view=vs-2022&toc=%2Fvisualstudio%2Fdebugger%2Ftoc.json)
-4. [First look at the Visual Studio Debugger](https://learn.microsoft.com/en-us/visualstudio/debugger/debugger-feature-tour?view=vs-2022)
-5. [Use breakpoints in the Visual Studio debugger](https://learn.microsoft.com/en-us/visualstudio/debugger/using-breakpoints?view=vs-2022)
-6. (Optional) [C# Breakpoints and Conditions](https://www.youtube.com/watch?v=YEL92u-3cRY)
-7. (Optional) [How to Debug in Visual Studio](https://www.youtube.com/watch?v=__3wlUxMXlA)
-8. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 4 : Generics
-9. [Constraints on type parameters (C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/constraints-on-type-parameters)
-10. [Differences Between C++ Templates and C# Generics (C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/differences-between-cpp-templates-and-csharp-generics)
+1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 3: Controlling Flow, Converting Types, and Handling Exceptions
+ 2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 4: Writing, Debugging, and Testing Functions
+ 3. [Debug your app with GitHub Copilot](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot?view=visualstudio)
+ 4. [Debug with Copilot Propmts](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot-prompts?view=visualstudio)
+ 5. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 8 : Exceptions
+ 6. [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
 
 #### General AI
 
@@ -30,21 +26,21 @@ Learn how the C# type system and generics shape your code, and practice debuggin
 
 1. As part of the **Mentor Training** path, watch the **fifth** of the eight videos in the **Communication Training** course using [this link](https://drive.google.com/file/d/1ncbYej5CvvJNVu6GlnKFTxxJ7iYjVXv0/view?usp=sharing). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **sixth** of the eight videos in the **Communication Training** course using [this link](https://drive.google.com/file/d/1L-xFO4gbmBmxepTldUT61_HuA4d3T9eU/view?usp=sharing). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 137.
-4. Choose 3 bloggers who write about C# and describe why they matter to you.
-5. Search for dotPeek, what is it? Open and investigate one of your program dlls that you have written so far.
+3. Choose 3 bloggers who write about C# and describe why they matter to you.
+4. Search for dotPeek, what is it? Open and investigate one of your program dlls that you have written so far.
+5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 137.
 6. Pass these exercises at exercism.io:
-   - Allergies
-   - Clock
-   - Circular Buffer
-   - Pangram
-   - Pascal's Triangle
+  - Allergies
+  - Clock
+  - Instruments of Texas
+  - Calculator Conundrum
+  - Wizards and Warriors 2
 7. Project: Calculator Console Application
-   - Create a console application that performs basic arithmetic operations (addition, subtraction, multiplication, and division) on two numbers entered by the user.
-     - The application should prompt the user to enter two numbers.
-     - The application should then prompt the user to choose an operation: addition, subtraction, multiplication, or division.
-     - The application should perform the chosen operation and display the result.
-     - The application should handle invalid inputs (e.g., division by zero).
+  - Create a console application that performs basic arithmetic operations (addition, subtraction, multiplication, and division) on two numbers entered by the user.
+    - The application should prompt the user to enter two numbers.
+    - The application should then prompt the user to choose an operation: addition, subtraction, multiplication, or division.
+    - The application should perform the chosen operation and display the result.
+    - The application should handle invalid inputs (e.g., division by zero).
 8. Project: Create a simple library system to store and manage different types of library items (e.g., books, magazines, DVDs). (This project will help you understand and work with generics in C#)
    - Your project should have the following components:
        - `LibraryItem<T>`: A generic class representing an item in the library.

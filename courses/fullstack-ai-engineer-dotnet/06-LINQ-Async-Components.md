@@ -8,12 +8,9 @@ Query data with LINQ and go deeper into multithreading and asynchronous C#, whic
 
 #### C# Language
 
-1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 10 : LINQ
-2. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 16 : Multithreading
-3. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 17 : Asynchronous Language Features
-4. [C# Lock Multithreading/Tasks](https://www.youtube.com/watch?v=Y8Go3c-brcg)
-5. [Thread Synchronization in C#](https://www.youtube.com/watch?v=5Zv8fF-KPrE)
-6. [Improve App Responsiveness: A Guide to C# Async/Await](https://www.youtube.com/watch?v=2moh18sh5p4)
+1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 10: Working with Data Using Entity Framework Core
+2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 11: Querying and Manipulating Data Using LINQ
+
 
 #### General AI
 
@@ -39,10 +36,13 @@ Query data with LINQ and go deeper into multithreading and asynchronous C#, whic
 
 1. As part of the **Mentor Training** path, watch the **fifth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1MBTCHtzWzmGqQEKe6U86jjzxUxxEtUn4). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **sixth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1EjO3sPNeiq8c0nKGB_oUyelM2jxVZRd1). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 316.
-4. Complete the [Working with LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/working-with-linq) tutorial. (Optional) Use [LINQPad](https://www.linqpad.net/) to run and inspect its queries.
-5. Pass these exercises at exercism.io:
-   - Grade School
+3. LinqPad exercises
+4. Exercism:
+  - ETL
+  - Grade School
+  - Yacht
+  
+5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 357.
 6. **Build and Evaluate a Prompt Tool** <!-- bc: 04-T1 -->
    - **Goal:** Turn one repeated product workflow into a bounded, reviewable prompt tool.
    - **Deliverable:** Prompt template, context pack, test inputs, structured outputs, rubric results, and human-review checklist under `docs/ai/`.

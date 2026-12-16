@@ -41,12 +41,7 @@ Learn how the C# type system and generics shape your code, and practice debuggin
     - The application should then prompt the user to choose an operation: addition, subtraction, multiplication, or division.
     - The application should perform the chosen operation and display the result.
     - The application should handle invalid inputs (e.g., division by zero).
-8. Project: Create a simple library system to store and manage different types of library items (e.g., books, magazines, DVDs). (This project will help you understand and work with generics in C#)
-   - Your project should have the following components:
-       - `LibraryItem<T>`: A generic class representing an item in the library.
-       - `Library`: A class containing a generic method to add items to a collection.
-       - `LibraryManager`: The main class to manage library items and demonstrate the use of generic collections.
-9. **Produce a Source-Grounded Feature Brief** <!-- bc: 03-T1 -->
+8. **Produce a Source-Grounded Feature Brief** <!-- bc: 03-T1 -->
    - **Goal:** Use research evidence to choose and scope the next product feature.
    - **Deliverable:** `docs/feature-research.md`, an AI tool feature-selection log, a guided-versus-direct Study Mode comparison, and a shareable notebook link or export.
    - **Requirements:**
@@ -64,7 +59,7 @@ Learn how the C# type system and generics shape your code, and practice debuggin
    - **Submission:**
      - `docs/feature-research.md`, AI tool feature-selection log, Study Mode comparison, and notebook link or export.
    - **Tip:** You can use this step's C# topic, such as generics, as the learning goal of the Study Mode session.
-10. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-11. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+9. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+10. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
     For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-12. Hold your live presentation on LinkedIn.
+11. Hold your live presentation on LinkedIn.

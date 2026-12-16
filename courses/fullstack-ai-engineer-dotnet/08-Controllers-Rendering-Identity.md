@@ -6,6 +6,11 @@ Implement controller-based endpoints and reusable filters, and protect product c
 
 ### Study Items  <!-- omit in toc -->
 
+#### C# Language
+
+1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 9: Delegates, Lambdas and Events
+
+
 #### ASP.NET Core
 
 1. Compare the implementation shape of controller-based and Minimal APIs and implement a cohesive controller endpoint set ([Book: Chapter 20](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-20), [ASP.NET Core API approaches](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/apis?view=aspnetcore-10.0), [Controller APIs @ 10:00](https://www.youtube.com/watch?v=38GNKtclDdE&t=600s))
@@ -24,8 +29,11 @@ Implement controller-based endpoints and reusable filters, and protect product c
 
 1. As part of the **Mentor Training** path, watch the **ninth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1lBqfqw7Th-zyc3XherR2GLCK3HtK2VaK). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **tenth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1_uRxg9mzKYycKT05O93r0-9Lh2McLjSb). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 374.
-4. **Build an Efficient Content Management Slice** <!-- bc: 06-T2 -->
+3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 460.
+4. Exercism:
+    - Accumulate
+    - Strain
+5. **Build an Efficient Content Management Slice** <!-- bc: 06-T2 -->
    - **Goal:** Manage content artifacts through controller endpoints and a rendering-aware Blazor UI.
    - **Deliverable:** Controller-based content endpoints, a filter for one cross-cutting concern, and a Blazor content list with lifecycle and render observations.
    - **Requirements:**
@@ -42,7 +50,7 @@ Implement controller-based endpoints and reusable filters, and protect product c
      - API request examples for the controller endpoints.
      - Filter and lifecycle evidence.
      - Render behavior comparison.
-5. **Build a Secured Navigable Experience** <!-- bc: 07-T2 -->
+6. **Build a Secured Navigable Experience** <!-- bc: 07-T2 -->
    - **Goal:** Give authenticated users access to appropriate product actions through reusable UI.
    - **Deliverable:** Authentication flow, protected API operations, parameterized Blazor pages, and a generic list or table component.
    - **Requirements:**
@@ -58,7 +66,7 @@ Implement controller-based endpoints and reusable filters, and protect product c
    - **Submission:**
      - Authentication and authorization test evidence.
      - Screenshots of routed UI states.
-6. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-7. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+7. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+8. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-8. Hold your live presentation on LinkedIn.
+9. Hold your live presentation on LinkedIn.

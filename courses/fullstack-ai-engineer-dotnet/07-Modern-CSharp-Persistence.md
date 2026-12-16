@@ -8,11 +8,11 @@ Catch up with modern C#, including nullable reference types, which also shape ho
 
 #### C# Language
 
-1. [What's new in C# 14](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14)
-2. [Nullable Reference Types in C#](https://docs.microsoft.com/en-us/dotnet/csharp/nullable-references)
-3. [Tutorial: Embracing Nullable Reference Types in C#](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/nullable-reference-types)
-4. [Upgrading Your Codebase with C# Nullable Reference Types](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/upgrade-to-nullable-references)
-5. [Exploring Nullable Reference Types: A Practical Guide](https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types)
+ 1. [Object Lifetime (Wikipedia article)](https://en.wikipedia.org/wiki/Object_lifetime)
+ 2. [Garbage Collection (Microsoft .Net Guid)](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/) - All sublinks are needed to be studied
+ 3. [Finalizers (Microsoft C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/finalizers)
+ 4. [dotMemory — .NET memory profiler by JetBrains (Youtube video)](https://youtube.com/playlist?list=PLQ176FUIyIUbEfA-XkqEBBNaU28RvtWEL)
+ 5. [5 Techniques to avoid Memory Leaks by Events in C# .NET you should know](https://web.archive.org/web/20220519175107/https://michaelscodingspot.com/5-techniques-to-avoid-memory-leaks-by-events-in-c-net-you-should-know/)
 
 #### General AI
 
@@ -36,13 +36,18 @@ Catch up with modern C#, including nullable reference types, which also shape ho
 
 1. As part of the **Mentor Training** path, watch the **seventh** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/16fch6aIfZL1laupMDYruy3HjmxV8WA-p). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **eighth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1REyXmFfCWTDpCrsbNoJojHjH9ZQEXzqx). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 357.
-4. Find and introduce 2 blog posts about how people experienced upgrading their projects to support nullable reference types.
-5. In your opinion, what's the biggest challenge in upgrading a project to nullable reference types?
-6. Find and introduce 2 libraries on GitHub which have enabled nullable reference types.
-7. Find a small GitHub project and help to make it use nullable reference types.
-8. Describe the situations that Pattern Matching helps. How does it help?
-9. **Specify and Test a Bounded AI Loop** <!-- bc: 05-T1 -->
+3. Exercism: 
+    - Object Relational Mapping 
+    - Orm in One Go 
+4. Look for some famous memory leak inspection tools. Name them and a little comparison of their features.
+5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 418.
+6. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 2 Technical Assistant.
+7. Find and introduce 2 blog posts about how people experienced upgrading their projects to support nullable reference types.
+8. In your opinion, what's the biggest challenge in upgrading a project to nullable reference types?
+9. Find and introduce 2 libraries on GitHub which have enabled nullable reference types.
+10. Find a small GitHub project and help to make it use nullable reference types.
+11. Describe the situations that Pattern Matching helps. How does it help?
+12. **Specify and Test a Bounded AI Loop** <!-- bc: 05-T1 -->
    - **Goal:** Define a safe iterative workflow for improving product content or data.
    - **Deliverable:** `docs/ai/bounded-loop.md` and a run log for a writer, critic, and reviser workflow.
    - **Requirements:**
@@ -55,7 +60,7 @@ Catch up with modern C#, including nullable reference types, which also shape ho
      - [ ] The run log demonstrates both success and controlled stopping.
    - **Submission:**
      - AI loop specification and run log.
-10. **Build the Persistent Responsive Feature** <!-- bc: 05-T2 -->
+13. **Build the Persistent Responsive Feature** <!-- bc: 05-T2 -->
     - **Goal:** Replace in-memory behavior with a usable database-backed vertical slice.
     - **Deliverable:** EF Core model and migration, documented CRUD API, and responsive Blazor list and details components.
     - **Requirements:**
@@ -73,7 +78,7 @@ Catch up with modern C#, including nullable reference types, which also shape ho
       - Migration files and database setup instructions.
       - OpenAPI document or screenshot.
       - Responsive screenshots at three viewport widths.
-11. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-12. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+14. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+15. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
     For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-13. Hold your live presentation on LinkedIn.
+16. Hold your live presentation on LinkedIn.

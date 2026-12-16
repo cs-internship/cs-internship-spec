@@ -2,17 +2,17 @@
 
 <!-- outcomes: AI-01 AI-02 AI-03 WEB-01 -->
 
-In this step, you will write your first C# programs, use Git to track your work, and host your code on GitHub. You will learn how generative AI works, where it fails, and why a person stays responsible for its results. You will also start your own project: an application you choose and build step by step throughout the program, and later show in your portfolio. You will choose its product domain and publish a semantic HTML page that presents the idea.
+In this step, you will write your first C# programs, use Git to track your work, and host your code on GitHub. You will learn how generative AI works, where it fails, and why a person stays responsible for its results. You will also start your own project: an application you choose and build step by step throughout the program, and later show in your project. You will choose its product domain and publish a semantic HTML page that presents the idea.
 
 ### Study Items  <!-- omit in toc -->
 
 #### C# Language
 
-1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 1 : C# Introduction
-2. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 2 : Basic Coding in C#
-3. [Introduction to Programming with CSharp](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/intro-to-csharp/local-environment)
-   1. Read all the four tutorials.
-   2. Run the codes locally while reading.
+1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 1: Hello C#! Welcome, .NET!
+2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 2: Speaking C#
+3. [Introduction to Programming with CSharp](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/)
+    1. Read the first five tutorials.
+    2. Run the codes locally while reading.
 
 #### General AI
 
@@ -28,18 +28,19 @@ In this step, you will write your first C# programs, use Git to track your work,
 
 1. As part of the **Mentor Training** path, watch the **third** of the eight videos in the **Communication Training** course using [this link](https://drive.google.com/file/d/1omtXZwZCVE7mmtQNM1TnGy7Py5KXLgBx/view?usp=sharing). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **fourth** of the eight videos in the **Communication Training** course using [this link](https://drive.google.com/file/d/1Nr_vAxNQ3wx7zOrc7v7RJNHfRWFTSac-/view?usp=sharing). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 88.
-4. Follow at least 3 people on LinkedIn and 5 people (or accounts) on Twitter that are active and famous on C#.
-5. Set up your development environment.
-   1. [Download](https://dotnet.microsoft.com/download) .Net core sdk and install it.
-   2. Create your first console app. Walk through [this tutorial](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
-6. Register at exercism.io. Join C# track in **practice mode**.
+3. Follow at least 3 people on LinkedIn and 5 people (or accounts) on X that are active and famous on C#.
+4. Set up your development environment.
+    1. [Download](https://dotnet.microsoft.com/download) .Net core sdk and install it.
+    2. Create your first console app. Walk through [this tutorial](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
+5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 88.
+6. Register at exercism.io. Join C# track in **practice mode**:
 7. Pass these exercises at exercism.io:
-   - Hello world (exercise number 1)
-   - Two Fer
-   - Leap
-   - RNA Transcription
-   - Gigasecond
+      - Hello world (exercise number 1)
+      - Two Fer  
+      - Leap  
+      - RNA Transcription  
+      - Gigaseconds
+      - interest-is-interesting
 8. Search about *bubble sort* algorithm. Write a program that has a method that receives a list of numbers and returns a sorted equivalent list. The method should be the bubble sort algorithm.
 9. **Create an AI Foundations Pack** <!-- bc: 01-T1 -->
     - **Goal:** Document the AI concepts, verification habits, and human responsibility that will guide the project.

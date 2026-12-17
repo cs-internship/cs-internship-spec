@@ -2,7 +2,7 @@
 
 <!-- outcomes: DOTNET-AI-05 DOTNET-AI-06 DOTNET-AI-07 DOTNET-AI-09 -->
 
-Turn the first product agent into an actor: agents call controlled tools, package reusable skills, coordinate as specialized teams, and expose auditable decision traces while the portfolio application stays in charge.
+Turn the first product agent into an actor: agents call controlled tools, package reusable skills, coordinate as specialized teams, and expose auditable decision traces while your own project stays in charge.
 
 ### Study Items  <!-- omit in toc -->
 

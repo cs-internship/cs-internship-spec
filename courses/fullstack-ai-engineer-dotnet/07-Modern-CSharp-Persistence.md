@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-12 API-09 API-10 WEB-05 BLAZOR-05 BLAZOR-06 -->
 
-Catch up with modern C#, including nullable reference types, which also shape how EF Core maps your data. Then move the portfolio application from temporary behavior to a documented, persistent, responsive product while applying bounded AI loops and richer component interactions.
+Catch up with modern C#, including nullable reference types, which also shape how EF Core maps your data. Then move your own project from temporary behavior to a documented, persistent, responsive product while applying bounded AI loops and richer component interactions.
 
 ### Study Items  <!-- omit in toc -->
 

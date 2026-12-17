@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-20 API-15 API-16 API-20 BLAZOR-19 DOTNET-AI-10 DOTNET-AI-11 -->
 
-Prepare the portfolio application for real operation by evaluating its AI opportunities, hardening and orchestrating its services, verifying its agent packages, and adding a validated generative interface.
+Prepare your own project for real operation by evaluating its AI opportunities, hardening and orchestrating its services, verifying its agent packages, and adding a validated generative interface.
 
 ### Study Items  <!-- omit in toc -->
 

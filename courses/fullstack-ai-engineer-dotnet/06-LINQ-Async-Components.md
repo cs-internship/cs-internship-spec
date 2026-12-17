@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-10 AI-11 API-07 API-08 WEB-04 BLAZOR-03 BLAZOR-04 -->
 
-Query data with LINQ and go deeper into multithreading and asynchronous C#, which the persistence work in Step 7 depends on. Give the portfolio application configurable services and reusable Blazor layouts and components, and build a reusable context pack and prompt tool that make AI work more reliable.
+Query data with LINQ and go deeper into multithreading and asynchronous C#, which the persistence work in Step 7 depends on. Give your own project configurable services and reusable Blazor layouts and components, and build a reusable context pack and prompt tool that make AI work more reliable.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -57,7 +57,7 @@ Query data with LINQ and go deeper into multithreading and asynchronous C#, whic
    - **Submission:**
      - Prompt tool and context pack under `docs/ai/`.
 7. **Create the Configurable Component Shell** <!-- bc: 04-T2 -->
-   - **Goal:** Give the portfolio application reusable UI and backend boundaries.
+   - **Goal:** Give your own project reusable UI and backend boundaries.
    - **Deliverable:** Configured application service, validated options, nested Blazor layout, and at least two reusable bound components.
    - **Requirements:**
      - Place product logic behind an injected interface.

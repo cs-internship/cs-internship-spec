@@ -8,8 +8,11 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
 
 #### C# Language
 
-1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 9 : Delegates, Lambdas and Events
-2. [Asynchronous programming with async and await](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)
+1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 7: Packaging and Distributing .NET Types
+2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 8: Working with Common .NET Types
+3. [Collections (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/collections) 
+4. [Covariance and Contravariance (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/)
+5. [Covariant and Contravariant (Dot Philosophy)](https://mehrandvd.com/2016/06/18/covariant-and-contravariant/) 
 
 #### General AI
 
@@ -27,8 +30,20 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
 
 1. As part of the **Mentor Training** path, watch the **first** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1O__WMdInuPReT-vxaCvBZXLIboJJxbzq?usp=share_link). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **second** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1y_mkcHY05rmvsItvC8jFw5ly8tdiEvsC?usp=share_link). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 244.
-4. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->
+3. Search for some more advanced collections available in BCL, name 3 of them and a little description about them.
+4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 244.
+5. Pass these exercises at exercism.io:
+  - High Scores
+  - Resistor Color
+  - Nucleotide Count
+  - Robot Name
+  - Parsing Log Files
+  - Squeaky Clean
+  - Roll the Die
+  -International Calling Connoisseur
+6. **Mini Project - Task Management System**  
+  - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
+7. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->
    - **Goal:** Complete the first vertical slice of the product with a running backend.
    - **Deliverable:** A running ASP.NET Core application and an information endpoint in the portfolio repository.
    - **Requirements:**
@@ -40,7 +55,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
      - [ ] Another learner can follow the README to run the application.
    - **Submission:**
      - Screenshot or response capture for the information endpoint.
-5. **Build a Source-Grounded Prompt and Assistant Lab** <!-- bc: 02-T1 -->
+8. **Build a Source-Grounded Prompt and Assistant Lab** <!-- bc: 02-T1 -->
    - **Goal:** Turn the step's technical readings into a verified learning artifact and a reusable source-to-implementation prompt.
    - **Deliverable:** `docs/prompt-lab.md` containing the source record, shared prompt set, browser-context record, assistant comparison, claim-verification table, corrected middleware trace, and three iterations of a source-to-implementation prompt with rubric results.
    - **Requirements:**
@@ -62,7 +77,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
      - [ ] The report shows the version 1 and version 2 failure-driven revisions and version 3 regression results for both ASP.NET Core articles and one linked Frontend reading, all scored with the same rubric.
    - **Submission:**
      - `docs/prompt-lab.md` with redacted response captures or transcripts and shared-context evidence for both assistant runs.
-6. **Add a Styled Minimal API Slice (Part B)** <!-- bc: 02-T2-b -->
+9. **Add a Styled Minimal API Slice (Part B)** <!-- bc: 02-T2-b -->
    - **Goal:** Introduce request processing and JSON behavior in your own project.
    - **Deliverable:** Custom request-logging middleware with a predicted-versus-observed trace and in-memory Minimal API endpoints for one product resource.
    - **Requirements:**
@@ -76,7 +91,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
    - **Submission:**
      - API request examples for success and failure cases.
      - Screenshot of the middleware output showing the predicted and observed order.
-7. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-8. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+10. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+11. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-9. Hold your live presentation on LinkedIn.
+12. Hold your live presentation on LinkedIn.

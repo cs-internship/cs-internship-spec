@@ -8,18 +8,7 @@ Learn how .NET manages memory and object lifetime and how C# reports and handles
 
 #### C# Language
 
-1. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 7 : Object Lifetime
-2. [Object Lifetime (Wikipedia article)](https://en.wikipedia.org/wiki/Object_lifetime)
-3. [Garbage Collection (Microsoft .NET Guide)](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/), focusing on these pages:
-   - [Fundamentals of garbage collection](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals)
-   - [Implement a Dispose method](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose)
-   - [Using objects that implement IDisposable](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/using-objects)
-4. [Finalizers (Microsoft C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/destructors)
-5. [dotMemory — .NET memory profiler by JetBrains (Youtube video)](https://youtube.com/playlist?list=PLQ176FUIyIUbEfA-XkqEBBNaU28RvtWEL)
-6. [5 Techniques to avoid Memory Leaks by Events in C# .NET you should know](https://web.archive.org/web/20220519175107/https://michaelscodingspot.com/5-techniques-to-avoid-memory-leaks-by-events-in-c-net-you-should-know/)
-7. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 8 : Exceptions
-8. [Checked or Unchecked Exceptions?](https://jenkov.com/tutorials/java-exception-handling/checked-or-unchecked-exceptions.html)
-9. [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
+ 1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 9: Working with Files, Streams, and Serialization
 
 #### General AI
 
@@ -45,8 +34,16 @@ Learn how .NET manages memory and object lifetime and how C# reports and handles
 2. As part of the **Mentor Training** path, watch the **third** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1O4JD5_fs6ako8-kvxhjv7_1qg6eoawvN?usp=share_link). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. As part of the **Mentor Training** path, watch the **fourth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1v38qtor7nZ00mPQDNbke8BNwgHK_vb6K). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 285.
-5. Look for some famous memory leak inspection tools. Name them and a little comparison of their features.
-6. **Create a Reviewed Product Visual** <!-- bc: 07-T1 -->
+5. Pass these exercises at exercism.io:
+  - Tournament
+6. Project: Animal Hierarchy with Covariance and Contravariance<br>
+  Project Description:
+  - In this mini-project, you'll build an animal hierarchy system to deepen your understanding of inheritance, polymorphism, covariance, and contravariance in C#.
+  - You'll start by creating a base `Animal` class with common properties like Name and Age, along with methods such as `Eat()`, `Sleep()`, and `MakeSound()`. 
+  - Then, you'll create derived classes like `Mammal`, `Bird`, and `Fish`, each with additional properties and behaviors.
+  - Specific animals like `Dog`, `Eagle`, and `Shark` will further extend these classes, overriding methods to provide specialized behavior.
+  - You’ll also implement generic interfaces to demonstrate covariance and contravariance, allowing different animal types to be managed in a flexible and type-safe way.and a little comparison of their features.
+7. **Create a Reviewed Product Visual** <!-- bc: 07-T1 -->
    - **Goal:** Produce a useful visual asset without losing human editorial control.
    - **Deliverable:** Image brief, at least three generated variations, selected final asset, evaluation rubric, and selection rationale under `docs/visuals/`.
    - **Requirements:**
@@ -59,7 +56,7 @@ Learn how .NET manages memory and object lifetime and how C# reports and handles
      - [ ] The final selection is supported by the documented evaluation rubric and human review.
    - **Submission:**
      - Visual brief, variants, final image, and evaluation rubric.
-7. **Build a Navigable and Validated Product Shell** <!-- bc: 03-T2 -->
+8. **Build a Navigable and Validated Product Shell** <!-- bc: 03-T2 -->
    - **Goal:** Connect a structured UI to a predictable API surface.
    - **Deliverable:** A Blazor application shell, responsive dashboard layout, and routed API endpoints with validation.
    - **Requirements:**
@@ -76,7 +73,7 @@ Learn how .NET manages memory and object lifetime and how C# reports and handles
      - The Blazor hosting decision.
      - API request examples covering routing and validation.
      - Screenshots of the Blazor pages at two viewport widths.
-8. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-9. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+9. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+10. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-10. Hold your live presentation on LinkedIn.
+11. Hold your live presentation on LinkedIn.

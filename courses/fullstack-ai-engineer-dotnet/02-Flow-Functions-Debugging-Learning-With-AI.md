@@ -1,4 +1,4 @@
-## Step 2. Types, Generics, and Learning with AI
+## Step 2. Control Flow, Functions, Debugging, and Learning with AI
 
 <!-- outcomes: AI-05 AI-06 AI-07 AI-08 -->
 
@@ -11,7 +11,7 @@ Learn how the C# type system and generics shape your code, and practice debuggin
 1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 3: Controlling Flow, Converting Types, and Handling Exceptions
  2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 4: Writing, Debugging, and Testing Functions
  3. [Debug your app with GitHub Copilot](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot?view=visualstudio)
- 4. [Debug with Copilot Propmts](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot-prompts?view=visualstudio)
+ 4. [Debug with Copilot Prompts](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot-prompts?view=visualstudio)
  5. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 8 : Exceptions
  6. [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
 

@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-05 AI-06 AI-07 AI-08 -->
 
-Learn how the C# type system and generics shape your code, and practice debugging it. In parallel, learn how to learn and research with AI: compare guided study with direct answers, build a source-grounded notebook, run the same question through two deep-research tools, and verify the claims before you use them to scope the next feature of your own project.
+Learn how to control the flow of a C# program, convert types, handle exceptions, and write, debug and test functions. In parallel, learn how to learn and research with AI: compare guided study with direct answers, build a source-grounded notebook, run the same question through two deep-research tools, and verify the claims before you use them to scope the next feature of your own project.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -17,12 +17,7 @@ Learn how the C# type system and generics shape your code, and practice debuggin
 
 #### General AI
 
-1. Watch [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw). Afterwards, explore:
-    - which text, file, image, model-selection, temporary-chat, canvas or workspace, Study Mode and deep-research features the AI tools you chose offer
-    - how each of these features works
-    - which learning or productivity goal each feature supports
-    - which features suit your own learning and which don't, and why
-
+1. Watch [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw). Afterwards, explore the text, file, image, model-selection, temporary-chat, canvas or workspace, Study Mode, and deep-research features available in the AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports.
 2. Watch [Introducing Study Mode](https://www.youtube.com/watch?v=XDYilxy1dn8), then read the [Study Mode Guide](https://help.openai.com/en/articles/11780217-study-mode) and [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices). Afterwards, conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check. Then compare it with direct-answer chat using the same learning goal and criteria.
 3. Watch [Gemini Notebook Integration](https://www.youtube.com/watch?v=Y-LTxr1bv9M), then read the [Product Guide](https://support.google.com/gemininotebook/answer/16164461?hl=en). Afterwards, build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material.
 4. Watch [Gemini Deep Research](https://youtu.be/-_FizlRlfYs?t=633) (from 10:33) and [ChatGPT Deep Research](https://www.youtube.com/watch?v=YkCDVn3_wiw), then read the [Gemini Deep Research guide](https://support.google.com/gemini/answer/15719111?hl=en), the [ChatGPT Deep Research guide](https://help.openai.com/en/articles/10500283-deep-research) and [Lateral reading](https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/). Afterwards, run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks.

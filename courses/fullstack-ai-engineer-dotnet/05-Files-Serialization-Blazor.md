@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-14 API-05 API-06 WEB-03 BLAZOR-01 BLAZOR-02 -->
 
-Learn how .NET manages memory and object lifetime and how C# reports and handles errors. Apply both while you design predictable routes and validation errors, lay out the application dashboard, and create your first Blazor pages. Along the way, generate a product visual and keep the final choice in human hands.
+Learn how to work with files and streams, and how to serialize objects so that data can be stored and exchanged. Then connect the two sides of your own project: design predictable API routes with useful validation errors, lay out a dashboard with Flexbox and Grid, and create your first Blazor pages. You will also generate several versions of a product visual with AI, compare them with a rubric, and make the final choice yourself.
 
 ### Study Items  <!-- omit in toc -->
 

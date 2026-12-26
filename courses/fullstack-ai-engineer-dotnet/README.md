@@ -9,12 +9,12 @@ This course takes interns from their first C# program to full-stack AI applicati
 - [Step 1. Introduction, AI Foundations, and HTML](01-Introduction-AI-Foundations.md)
 - [Step 2. Control Flow, Functions, Debugging, and Learning with AI](02-Flow-Functions-Debugging-Learning-With-AI.md)
 - [Step 3. Object-Oriented Programming, Inheritance, and Verified Content](03-OOP-Inheritance-Verified-Content.md)
-- [Step 4. Delegates, Lambdas, and the First Web API](04-Delegates-Lambdas-Web-API.md)
-- [Step 5. Object Lifetime, Exceptions, and the First Blazor App](05-Object-Lifetime-Exceptions-Blazor.md)
-- [Step 6. LINQ, Asynchronous Programming, and Component Architecture](06-LINQ-Async-Components.md)
-- [Step 7. Modern C# and Persistent Applications](07-Modern-CSharp-Persistence.md)
-- [Step 8. Controllers, Rendering, Identity, and Navigation](08-Controllers-Rendering-Identity.md)
-- [Step 9. Forms, Observability, and the First AI Feature](09-Forms-Observability-First-AI-Feature.md)
+- [Step 4. Common .NET Types, Collections, and the First Web API](04-Types-Collections-Web-API.md)
+- [Step 5. Files, Serialization, and the First Blazor App](05-Files-Serialization-Blazor.md)
+- [Step 6. Entity Framework Core, LINQ, and Component Architecture](06-EF-Core-LINQ-Components.md)
+- [Step 7. Object Lifetime, Memory Management, and Persistent Applications](07-Object-Lifetime-Memory-Persistence.md)
+- [Step 8. Delegates, Lambdas, Controllers, and Identity](08-Delegates-Lambdas-Controllers-Identity.md)
+- [Step 9. Multithreading, Async Programming, and the First AI Feature](09-Multithreading-Async-First-AI-Feature.md)
 - [Step 10. Agent-Assisted Integration](10-Agent-Assisted-Integration.md)
 - [Step 11. Reliable and Automated Workflows](11-Reliable-Automated-Workflows.md)
 - [Step 12. Agent Tools, Skills, and Coordination](12-Agent-Tools-Skills-Coordination.md)
@@ -59,3 +59,4 @@ This course follows the same processes as the other CS Internship courses:
 ## Attribution <!-- omit in toc -->
  
 This course adapts material from the [CrystaCode Full-Stack AI Bootcamp](https://github.com/CrystaCode/full-stack-ai-bootcamp), Copyright (c) 2026 CrystaCode, used under the MIT License. See [ATTRIBUTION.md](ATTRIBUTION.md) for the license and the adapted upstream version, and [course-map.md](course-map.md) for how every step maps to its sources.
+ 

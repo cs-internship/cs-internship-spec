@@ -27,12 +27,12 @@
 | ۱ | [Introduction, AI Foundations, and HTML](01-Introduction-AI-Foundations.md) | مقدمات C# و Git، مبانی هوش مصنوعی مولد و راستی‌آزمایی خروجی مدل‌ها، صفحه‌ی HTML محصول |
 | ۲ | [Control Flow, Functions, Debugging, and Learning with AI](02-Flow-Functions-Debugging-Learning-With-AI.md) | کنترل جریان برنامه، تبدیل نوع و مدیریت استثناها، نوشتن و اشکال‌زدایی توابع، یادگیری و پژوهش با ابزارهای هوش مصنوعی |
 | ۳ | [Object-Oriented Programming, Inheritance, and Verified Content](03-OOP-Inheritance-Verified-Content.md) | برنامه‌نویسی شیءگرا، اینترفیس‌ها و وراثت، تولید محتوای راستی‌آزمایی‌شده، استایل‌دهی با CSS |
-| ۴ | [Delegates, Lambdas, and the First Web API](04-Delegates-Lambdas-Web-API.md) | دلیگیت‌ها و لامبداها، مقدمه‌ی async و await، نخستین اپلیکیشن ASP.NET Core، میان‌افزارها و Minimal API |
-| ۵ | [Object Lifetime, Exceptions, and the First Blazor App](05-Object-Lifetime-Exceptions-Blazor.md) | چرخه‌ی عمر اشیا و استثناها، مسیریابی و اعتبارسنجی، چیدمان با Flexbox و Grid، نخستین صفحات Blazor |
-| ۶ | [LINQ, Asynchronous Programming, and Component Architecture](06-LINQ-Async-Components.md) | LINQ و برنامه‌نویسی ناهمگام، تزریق وابستگی و پیکربندی، کامپوننت‌های Blazor، مهندسی زمینه (context) |
-| ۷ | [Modern C# and Persistent Applications](07-Modern-CSharp-Persistence.md) | ویژگی‌های جدید C#، ذخیره‌سازی داده با EF Core، مستندسازی API، طراحی واکنش‌گرا |
-| ۸ | [Controllers, Rendering, Identity, and Navigation](08-Controllers-Rendering-Identity.md) | کنترلرها و فیلترها، احراز هویت و مجوزدهی، رندر و مسیریابی در Blazor |
-| ۹ | [Forms, Observability, and the First AI Feature](09-Forms-Observability-First-AI-Feature.md) | فرم‌ها و اعتبارسنجی، لاگ‌برداری ساختاریافته، نخستین قابلیت هوش مصنوعی |
+| ۴ | [Common .NET Types, Collections, and the First Web API](04-Types-Collections-Web-API.md) | انواع پرکاربرد دات‌نت و کالکشن‌ها، نخستین اپلیکیشن ASP.NET Core، میان‌افزارها و Minimal API |
+| ۵ | [Files, Serialization, and the First Blazor App](05-Files-Serialization-Blazor.md) | کار با فایل‌ها و استریم‌ها، سریال‌سازی، مسیریابی و اعتبارسنجی، چیدمان با Flexbox و Grid، نخستین صفحات Blazor |
+| ۶ | [Entity Framework Core, LINQ, and Component Architecture](06-EF-Core-LINQ-Components.md) | کار با پایگاه داده با EF Core، پرس‌وجو با LINQ، تزریق وابستگی و پیکربندی، کامپوننت‌های Blazor، مهندسی زمینه (context) |
+| ۷ | [Object Lifetime, Memory Management, and Persistent Applications](07-Object-Lifetime-Memory-Persistence.md) | چرخه‌ی عمر اشیا و مدیریت حافظه، ذخیره‌سازی داده با EF Core، مستندسازی API، طراحی واکنش‌گرا |
+| ۸ | [Delegates, Lambdas, Controllers, and Identity](08-Delegates-Lambdas-Controllers-Identity.md) | دلیگیت‌ها، لامبداها و رویدادها، کنترلرها و فیلترها، احراز هویت و مجوزدهی، رندر و مسیریابی در Blazor |
+| ۹ | [Multithreading, Async Programming, and the First AI Feature](09-Multithreading-Async-First-AI-Feature.md) | چندنخی و برنامه‌نویسی ناهمگام، فرم‌ها و اعتبارسنجی، لاگ‌برداری ساختاریافته، نخستین قابلیت هوش مصنوعی |
 | ۱۰ | [Agent-Assisted Integration](10-Agent-Assisted-Integration.md) | توسعه با کمک ایجنت‌ها، فراخوانی APIهای خارجی، JavaScript Interop، نخستین ایجنت محصول |
 | ۱۱ | [Reliable and Automated Workflows](11-Reliable-Automated-Workflows.md) | پردازش پس‌زمینه، آزمون خودکار، گردش‌کارهای چندمرحله‌ای ایجنت |
 | ۱۲ | [Agent Tools, Skills, and Coordination](12-Agent-Tools-Skills-Coordination.md) | ابزارهای ایجنت و MCP، مهارت‌های قابل‌استفاده‌ی مجدد، هماهنگی چند ایجنت |
@@ -66,3 +66,4 @@
 - [Microsoft Extensions AI](https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai) و [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/?pivots=programming-language-csharp)
  
 بخش‌هایی از این دوره از [CrystaCode Full-Stack AI Bootcamp](https://github.com/CrystaCode/full-stack-ai-bootcamp) با حق نشر ۲۰۲۶ متعلق به CrystaCode و تحت مجوز MIT اقتباس شده است. متن مجوز و نسخه‌ی مبنای اقتباس در [ATTRIBUTION.md](ATTRIBUTION.md) و نگاشت هر استپ به منابع آن در [course-map.md](course-map.md) آمده است.
+ 

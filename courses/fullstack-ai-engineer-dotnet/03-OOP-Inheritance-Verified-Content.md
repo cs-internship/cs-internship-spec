@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-13 WEB-02 -->
 
-Organize data with C# collections and model type hierarchies with inheritance. Then turn the verified research brief from Step 2 into content for three different audiences without inventing claims, and give the product page its first stylesheet.
+Learn how to build your own types with object-oriented programming: design classes, implement interfaces, share behavior through inheritance, and use constraints to keep generic code type-safe. In parallel, turn the feature brief from Step 2 into an article, an email, and a social post without adding unsupported claims, and record what you corrected. You will also learn the basics of CSS and give your product page its first stylesheet.
 
 ### Study Items  <!-- omit in toc -->
 

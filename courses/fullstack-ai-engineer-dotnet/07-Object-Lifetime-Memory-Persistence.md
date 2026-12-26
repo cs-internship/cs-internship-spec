@@ -2,7 +2,7 @@
 
 <!-- outcomes: AI-12 API-09 API-10 WEB-05 BLAZOR-05 BLAZOR-06 -->
 
-Catch up with modern C#, including nullable reference types, which also shape how EF Core maps your data. Then move your own project from temporary behavior to a documented, persistent, responsive product while applying bounded AI loops and richer component interactions.
+Learn how .NET manages object lifetime and memory, how garbage collection works, and how to find and prevent memory leaks. Then move your own project from in-memory data to a real database with EF Core migrations, document its API with OpenAPI, and make its Blazor interface responsive and interactive. In parallel, design an AI loop with clear limits, stop conditions, and human approval points.
 
 ### Study Items  <!-- omit in toc -->
 

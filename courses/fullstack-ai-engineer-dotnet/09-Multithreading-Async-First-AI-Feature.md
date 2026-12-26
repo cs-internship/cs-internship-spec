@@ -1,8 +1,8 @@
-## Step 9. Forms, Observability, and the First AI Feature
+## Step 9. Multithreading, Async Programming, and the First AI Feature
 
 <!-- outcomes: AI-15 AI-16 API-14 BLAZOR-12 BLAZOR-13 BLAZOR-14 DOTNET-AI-01 -->
 
-Add trustworthy data entry, structured diagnostics, and the first provider-neutral AI capability while communicating the product through a verified presentation.
+Learn how to run work in parallel, synchronize threads safely, and write asynchronous code with async and await. Then make data entry in your own project safer with validated Blazor forms, make problems easier to diagnose with structured logging, and add your first AI feature through Microsoft Extensions AI without depending on one provider. You will also use GitHub Copilot on a small, reviewed change and present your product's story from verified sources.
 
 ### Study Items  <!-- omit in toc -->
 

@@ -1,8 +1,8 @@
-## Step 8. Controllers, Rendering, Identity, and Navigation
+## Step 8. Delegates, Lambdas, Controllers, and Identity
 
 <!-- outcomes: API-11 API-12 API-13 BLAZOR-07 BLAZOR-08 BLAZOR-09 BLAZOR-10 BLAZOR-11 -->
 
-Implement controller-based endpoints and reusable filters, and protect product capabilities with authentication and authorization. On the Blazor side, observe component lifecycles and rendering, then build reusable templated components and routed pages with deliberate navigation behavior.
+Learn how delegates, lambdas, and events let you pass behavior as data and respond to changes in a C# program. Then extend your own project with controller-based endpoints and reusable filters, and protect its operations with authentication and authorization. On the Blazor side, observe how components live and render, build generic and templated components, and create routed pages that protect unsaved work during navigation.
 
 ### Study Items  <!-- omit in toc -->
 

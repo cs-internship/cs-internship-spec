@@ -1,4 +1,4 @@
-## Step 6. LINQ, Asynchronous Programming, and Component Architecture
+## Step 6. Entity Framework Core, LINQ, and Component Architecture
 
 <!-- outcomes: AI-10 AI-11 API-07 API-08 WEB-04 BLAZOR-03 BLAZOR-04 -->
 

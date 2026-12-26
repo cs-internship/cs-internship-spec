@@ -1,4 +1,4 @@
-## Step 4. Delegates, Lambdas, and the First Web API
+## Step 4. Common .NET Types, Collections, and the First Web API
 
 <!-- outcomes: AI-04 AI-09 API-01 API-02 API-03 API-04 -->
 

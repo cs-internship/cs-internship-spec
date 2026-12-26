@@ -1,4 +1,4 @@
-## Step 8. Controllers, Rendering, Identity, and Navigation
+## Step 8. Delegates, Lambdas, Controllers, and Identity
 
 <!-- outcomes: API-11 API-12 API-13 BLAZOR-07 BLAZOR-08 BLAZOR-09 BLAZOR-10 BLAZOR-11 -->
 

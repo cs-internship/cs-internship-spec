@@ -1,4 +1,4 @@
-## Step 9. Forms, Observability, and the First AI Feature
+## Step 9. Multithreading, Async Programming, and the First AI Feature
 
 <!-- outcomes: AI-15 AI-16 API-14 BLAZOR-12 BLAZOR-13 BLAZOR-14 DOTNET-AI-01 -->
 

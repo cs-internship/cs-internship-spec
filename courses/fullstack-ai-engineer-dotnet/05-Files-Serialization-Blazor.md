@@ -1,4 +1,4 @@
-## Step 5. Object Lifetime, Exceptions, and the First Blazor App
+## Step 5. Files, Serialization, and the First Blazor App
 
 <!-- outcomes: AI-14 API-05 API-06 WEB-03 BLAZOR-01 BLAZOR-02 -->
 

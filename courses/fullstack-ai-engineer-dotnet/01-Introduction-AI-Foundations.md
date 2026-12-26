@@ -11,8 +11,8 @@ In this step, you will write your first C# programs, use Git to track your work,
 1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 1: Hello C#! Welcome, .NET!
 2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 2: Speaking C#
 3. [Introduction to Programming with CSharp](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/)
-    1. Read the first five tutorials.
-    2. Run the codes locally while reading.
+    - Read the first five tutorials.
+    - Run the codes locally while reading.
 
 #### General AI
 
@@ -33,34 +33,34 @@ In this step, you will write your first C# programs, use Git to track your work,
 2. As part of the **Mentor Training** path, watch the **fourth** of the eight videos in the **Communication Training** course using [this link](https://drive.google.com/file/d/1Nr_vAxNQ3wx7zOrc7v7RJNHfRWFTSac-/view?usp=sharing). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. Follow at least 3 people on LinkedIn and 5 people (or accounts) on X that are active and famous on C#.
 4. Set up your development environment.
-    1. [Download](https://dotnet.microsoft.com/download) .Net core sdk and install it.
-    2. Create your first console app. Walk through [this tutorial](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
+  1. [Download](https://dotnet.microsoft.com/download) .Net core sdk and install it.
+  2. Create your first console app. Walk through [this tutorial](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 88.
 6. Register at exercism.io. Join C# track in **practice mode**:
 7. Pass these exercises at exercism.io:
-      - Hello world (exercise number 1)
-      - Two Fer  
-      - Leap  
-      - RNA Transcription  
-      - Gigaseconds
-      - interest-is-interesting
+    - Hello world (exercise number 1)
+    - Two Fer  
+    - Leap  
+    - RNA Transcription  
+    - Gigaseconds
+    - interest-is-interesting
 8. Search about *bubble sort* algorithm. Write a program that has a method that receives a list of numbers and returns a sorted equivalent list. The method should be the bubble sort algorithm.
 9. **Create an AI Foundations Pack** <!-- bc: 01-T1 -->
-    - **Goal:** Document the AI concepts, verification habits, and human responsibility that will guide the project.
-    - **Deliverable:** `docs/ai-foundations.md` containing a short plain-language LLM explanation, five possible AI applications, three decisions that remain human-controlled, and a hallucination and verification test table.
-    - **Requirements:**
-      - Run two model checks whose answers can be verified: one normal factual question and one question with a false premise or nonexistent detail.
-      - For each check, record the prompt, response, source or known answer, unsupported or invented details, correction, and final human decision.
-      - Explain briefly how an LLM generates text and why its answer may be wrong.
-    - **Acceptance criteria:**
-      - [ ] The explanation describes next-token prediction in plain language and states that a plausible response may still be wrong.
-      - [ ] The report lists five possible applications and three decisions that remain human-controlled.
-      - [ ] The test table contains both required checks.
-      - [ ] Each checked claim has evidence and a verdict of verified, contradicted, or not verifiable.
-      - [ ] Unsupported or invented details are identified as possible hallucinations and are corrected or rejected.
-      - [ ] Each check records who owns the final decision and whether the model output is used, corrected, or rejected.
-    - **Submission:**
-      - `docs/ai-foundations.md`.
+  - **Goal:** Document the AI concepts, verification habits, and human responsibility that will guide the project.
+  - **Deliverable:** `docs/ai-foundations.md` containing a short plain-language LLM explanation, five possible AI applications, three decisions that remain human-controlled, and a hallucination and verification test table.
+  - **Requirements:**
+    - Run two model checks whose answers can be verified: one normal factual question and one question with a false premise or nonexistent detail.
+    - For each check, record the prompt, response, source or known answer, unsupported or invented details, correction, and final human decision.
+    - Explain briefly how an LLM generates text and why its answer may be wrong.
+  - **Acceptance criteria:**
+    - [ ] The explanation describes next-token prediction in plain language and states that a plausible response may still be wrong.
+    - [ ] The report lists five possible applications and three decisions that remain human-controlled.
+    - [ ] The test table contains both required checks.
+    - [ ] Each checked claim has evidence and a verdict of verified, contradicted, or not verifiable.
+    - [ ] Unsupported or invented details are identified as possible hallucinations and are corrected or rejected.
+    - [ ] Each check records who owns the final decision and whether the model output is used, corrected, or rejected.
+  - **Submission:**
+    - `docs/ai-foundations.md`.
 10. **Start Your Own Project (Part A)** <!-- bc: 01-T2-a -->
     - **Goal:** Create the first vertical slice of the product.
     - **Deliverable:** A repository containing a semantic HTML product page.

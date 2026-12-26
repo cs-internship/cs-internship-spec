@@ -12,8 +12,7 @@ Learn how to control the flow of a C# program, convert types, handle exceptions,
  2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 4: Writing, Debugging, and Testing Functions
  3. [Debug your app with GitHub Copilot](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot?view=visualstudio)
  4. [Debug with Copilot Prompts](https://learn.microsoft.com/en-us/visualstudio/debugger/debug-with-copilot-prompts?view=visualstudio)
- 5. [C# book](https://www.oreilly.com/library/view/programming-c-12/9781098158354/), chapter 8 : Exceptions
- 6. [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
+ 5. [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
 
 #### General AI
 

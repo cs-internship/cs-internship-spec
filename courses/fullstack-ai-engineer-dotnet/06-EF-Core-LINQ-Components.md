@@ -38,9 +38,9 @@ Learn how to work with a database through Entity Framework Core and query data w
 2. As part of the **Mentor Training** path, watch the **sixth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1EjO3sPNeiq8c0nKGB_oUyelM2jxVZRd1). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. LinqPad exercises
 4. Exercism:
-  - ETL
-  - Grade School
-  - Yacht
+    - ETL
+    - Grade School
+    - Yacht
   
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 357.
 6. **Build and Evaluate a Prompt Tool** <!-- bc: 04-T1 -->

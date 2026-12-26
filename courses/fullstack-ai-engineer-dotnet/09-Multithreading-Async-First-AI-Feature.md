@@ -44,7 +44,7 @@ Learn how to run work in parallel, synchronize threads safely, and write asynchr
 4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 491.
 5. Exercism :
    - Parallel Letter Frequency 
-5. **Present the Product Story** <!-- bc: 08-T1 -->
+6. **Present the Product Story** <!-- bc: 08-T1 -->
    - **Goal:** Explain the product problem, evidence, current solution, risks, and next milestone to a defined audience.
    - **Deliverable:** A concise slide deck, speaker notes, source list, fact-check record, accessibility check, and rehearsal notes.
    - **Requirements:**
@@ -57,7 +57,7 @@ Learn how to run work in parallel, synchronize threads safely, and write asynchr
      - [ ] Rehearsal notes identify and resolve at least two clarity problems.
    - **Submission:**
      - Presentation package and rehearsal notes.
-6. **Build a Validated and Observable Editing Flow** <!-- bc: 08-T2 -->
+7. **Build a Validated and Observable Editing Flow** <!-- bc: 08-T2 -->
    - **Goal:** Make data changes safe for users and diagnosable for developers.
    - **Deliverable:** Blazor create or edit form, custom validation, unsaved-change feedback, structured server logs, and a diagnosed failure note.
    - **Requirements:**
@@ -73,7 +73,7 @@ Learn how to run work in parallel, synchronize threads safely, and write asynchr
    - **Submission:**
      - Form validation and logging evidence.
      - Copilot work log and reviewed diff.
-7. **Add the First AI Capability** <!-- bc: 08-T3 -->
+8. **Add the First AI Capability** <!-- bc: 08-T3 -->
    - **Goal:** Integrate a bounded generative feature without coupling the application to one provider.
    - **Deliverable:** An injected AI service, configuration, API endpoint or application service, reviewed output, and non-AI fallback.
    - **Requirements:**
@@ -88,8 +88,8 @@ Learn how to run work in parallel, synchronize threads safely, and write asynchr
      - [ ] The feature has at least three recorded evaluation cases.
    - **Submission:**
      - AI feature evaluation cases and configuration instructions.
-8. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 3 Technical Assistant.
-9. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-10. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+9. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 3 Technical Assistant.
+10. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+11. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-11. Hold your live presentation on LinkedIn.
+12. Hold your live presentation on LinkedIn.

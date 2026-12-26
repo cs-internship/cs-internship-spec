@@ -40,7 +40,7 @@ Learn how .NET types are packaged and distributed, work with common .NET types, 
   - Parsing Log Files
   - Squeaky Clean
   - Roll the Die
-  -International Calling Connoisseur
+  - International Calling Connoisseur
 6. **Mini Project - Task Management System**  
   - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
 7. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->

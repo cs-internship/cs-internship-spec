@@ -42,7 +42,7 @@ Learn how to work with files and streams, and how to serialize objects so that d
   - You'll start by creating a base `Animal` class with common properties like Name and Age, along with methods such as `Eat()`, `Sleep()`, and `MakeSound()`. 
   - Then, you'll create derived classes like `Mammal`, `Bird`, and `Fish`, each with additional properties and behaviors.
   - Specific animals like `Dog`, `Eagle`, and `Shark` will further extend these classes, overriding methods to provide specialized behavior.
-  - You’ll also implement generic interfaces to demonstrate covariance and contravariance, allowing different animal types to be managed in a flexible and type-safe way.and a little comparison of their features.
+  - You’ll also implement generic interfaces to demonstrate covariance and contravariance, allowing different animal types to be managed in a flexible and type-safe way and a little comparison of their features.
 7. **Create a Reviewed Product Visual** <!-- bc: 07-T1 -->
    - **Goal:** Produce a useful visual asset without losing human editorial control.
    - **Deliverable:** Image brief, at least three generated variations, selected final asset, evaluation rubric, and selection rationale under `docs/visuals/`.

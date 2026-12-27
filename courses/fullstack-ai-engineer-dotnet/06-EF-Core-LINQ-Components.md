@@ -1,8 +1,8 @@
-## Step 6. LINQ, Asynchronous Programming, and Component Architecture
+## Step 6. Entity Framework Core, LINQ, and Component Architecture
 
 <!-- outcomes: AI-10 AI-11 API-07 API-08 WEB-04 BLAZOR-03 BLAZOR-04 -->
 
-Query data with LINQ and go deeper into multithreading and asynchronous C#, which the persistence work in Step 7 depends on. Give your own project configurable services and reusable Blazor layouts and components, and build a reusable context pack and prompt tool that make AI work more reliable.
+Learn how to work with a database through Entity Framework Core and query data with LINQ, which prepares you to add persistence to your own project in Step 7. Then give the project a cleaner structure with dependency injection, validated configuration, nested Blazor layouts, and reusable components. In parallel, build a prompt tool and a reusable context pack, and test whether the added context really improves the results.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -38,9 +38,9 @@ Query data with LINQ and go deeper into multithreading and asynchronous C#, whic
 2. As part of the **Mentor Training** path, watch the **sixth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1EjO3sPNeiq8c0nKGB_oUyelM2jxVZRd1). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. LinqPad exercises
 4. Exercism:
-  - ETL
-  - Grade School
-  - Yacht
+    - ETL
+    - Grade School
+    - Yacht
   
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 357.
 6. **Build and Evaluate a Prompt Tool** <!-- bc: 04-T1 -->

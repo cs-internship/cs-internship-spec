@@ -1,8 +1,8 @@
-## Step 5. Object Lifetime, Exceptions, and the First Blazor App
+## Step 5. Files, Serialization, and the First Blazor App
 
 <!-- outcomes: AI-14 API-05 API-06 WEB-03 BLAZOR-01 BLAZOR-02 -->
 
-Learn how .NET manages memory and object lifetime and how C# reports and handles errors. Apply both while you design predictable routes and validation errors, lay out the application dashboard, and create your first Blazor pages. Along the way, generate a product visual and keep the final choice in human hands.
+Learn how to work with files and streams, and how to serialize objects so that data can be stored and exchanged. Then connect the two sides of your own project: design predictable API routes with useful validation errors, lay out a dashboard with Flexbox and Grid, and create your first Blazor pages. You will also generate several versions of a product visual with AI, compare them with a rubric, and make the final choice yourself.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -42,7 +42,7 @@ Learn how .NET manages memory and object lifetime and how C# reports and handles
   - You'll start by creating a base `Animal` class with common properties like Name and Age, along with methods such as `Eat()`, `Sleep()`, and `MakeSound()`. 
   - Then, you'll create derived classes like `Mammal`, `Bird`, and `Fish`, each with additional properties and behaviors.
   - Specific animals like `Dog`, `Eagle`, and `Shark` will further extend these classes, overriding methods to provide specialized behavior.
-  - You’ll also implement generic interfaces to demonstrate covariance and contravariance, allowing different animal types to be managed in a flexible and type-safe way.and a little comparison of their features.
+  - You’ll also implement generic interfaces to demonstrate covariance and contravariance, allowing different animal types to be managed in a flexible and type-safe way and a little comparison of their features.
 7. **Create a Reviewed Product Visual** <!-- bc: 07-T1 -->
    - **Goal:** Produce a useful visual asset without losing human editorial control.
    - **Deliverable:** Image brief, at least three generated variations, selected final asset, evaluation rubric, and selection rationale under `docs/visuals/`.

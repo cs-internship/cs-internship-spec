@@ -1,8 +1,8 @@
-## Step 4. Delegates, Lambdas, and the First Web API
+## Step 4. Common .NET Types, Collections, and the First Web API
 
 <!-- outcomes: AI-04 AI-09 API-01 API-02 API-03 API-04 -->
 
-Learn how delegates, lambdas, and events work in C# and take a first look at async and await, because ASP.NET Core is built on them. Then run your first ASP.NET Core application, trace requests through its middleware pipeline, and build a small Minimal API, while you practice source-grounded prompting and verification on the same technical readings.
+Learn how .NET types are packaged and distributed, work with common .NET types, and choose the right collection for your data. Then start the backend of your own project: run your first ASP.NET Core application, trace requests through its middleware pipeline, and build a small Minimal API. Along the way, compare two AI browser assistants on the same technical article, verify their answers against it, and design a reusable prompt.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -40,7 +40,7 @@ Learn how delegates, lambdas, and events work in C# and take a first look at asy
   - Parsing Log Files
   - Squeaky Clean
   - Roll the Die
-  -International Calling Connoisseur
+  - International Calling Connoisseur
 6. **Mini Project - Task Management System**  
   - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
 7. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->

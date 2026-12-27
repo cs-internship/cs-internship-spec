@@ -1,8 +1,8 @@
-## Step 7. Modern C# and Persistent Applications
+## Step 7. Object Lifetime, Memory Management, and Persistent Applications
 
 <!-- outcomes: AI-12 API-09 API-10 WEB-05 BLAZOR-05 BLAZOR-06 -->
 
-Catch up with modern C#, including nullable reference types, which also shape how EF Core maps your data. Then move your own project from temporary behavior to a documented, persistent, responsive product while applying bounded AI loops and richer component interactions.
+Learn how .NET manages object lifetime and memory, how garbage collection works, and how to find and prevent memory leaks. Then move your own project from in-memory data to a real database with EF Core migrations, document its API with OpenAPI, and make its Blazor interface responsive and interactive. In parallel, design an AI loop with clear limits, stop conditions, and human approval points.
 
 ### Study Items  <!-- omit in toc -->
 
@@ -41,13 +41,12 @@ Catch up with modern C#, including nullable reference types, which also shape ho
     - Orm in One Go 
 4. Look for some famous memory leak inspection tools. Name them and a little comparison of their features.
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 418.
-6. After thoroughly reviewing the ["Technical Assistant Role"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Technical%20Assistant%20Role%20--%20fa.md) document, submit your request to serve as a Level 2 Technical Assistant.
-7. Find and introduce 2 blog posts about how people experienced upgrading their projects to support nullable reference types.
-8. In your opinion, what's the biggest challenge in upgrading a project to nullable reference types?
-9. Find and introduce 2 libraries on GitHub which have enabled nullable reference types.
-10. Find a small GitHub project and help to make it use nullable reference types.
-11. Describe the situations that Pattern Matching helps. How does it help?
-12. **Specify and Test a Bounded AI Loop** <!-- bc: 05-T1 -->
+6. Find and introduce 2 blog posts about how people experienced upgrading their projects to support nullable reference types.
+7. In your opinion, what's the biggest challenge in upgrading a project to nullable reference types?
+8. Find and introduce 2 libraries on GitHub which have enabled nullable reference types.
+9. Find a small GitHub project and help to make it use nullable reference types.
+10. Describe the situations that Pattern Matching helps. How does it help?
+11. **Specify and Test a Bounded AI Loop** <!-- bc: 05-T1 -->
    - **Goal:** Define a safe iterative workflow for improving product content or data.
    - **Deliverable:** `docs/ai/bounded-loop.md` and a run log for a writer, critic, and reviser workflow.
    - **Requirements:**
@@ -60,7 +59,7 @@ Catch up with modern C#, including nullable reference types, which also shape ho
      - [ ] The run log demonstrates both success and controlled stopping.
    - **Submission:**
      - AI loop specification and run log.
-13. **Build the Persistent Responsive Feature** <!-- bc: 05-T2 -->
+12. **Build the Persistent Responsive Feature** <!-- bc: 05-T2 -->
     - **Goal:** Replace in-memory behavior with a usable database-backed vertical slice.
     - **Deliverable:** EF Core model and migration, documented CRUD API, and responsive Blazor list and details components.
     - **Requirements:**
@@ -78,7 +77,7 @@ Catch up with modern C#, including nullable reference types, which also shape ho
       - Migration files and database setup instructions.
       - OpenAPI document or screenshot.
       - Responsive screenshots at three viewport widths.
-14. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-15. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+13. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+14. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
     For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-16. Hold your live presentation on LinkedIn.
+15. Hold your live presentation on LinkedIn.

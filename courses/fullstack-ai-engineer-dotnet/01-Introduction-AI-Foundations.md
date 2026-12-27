@@ -11,14 +11,17 @@ In this step, you will write your first C# programs, use Git to track your work,
 1. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 1: Hello C#! Welcome, .NET!
 2. [C# 15 and .NET 11 – Modern Cross-Platform Development Fundamentals](https://www.packtpub.com/en-us/product/c-15-and-net-11-modern-cross-platform-development-fundamentals-9781807306687), chapter 2: Speaking C#
 3. [Introduction to Programming with CSharp](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/)
-    1. Read the first five tutorials.
-    2. Run the codes locally while reading.
+    - Read the first five tutorials.
+    - Run the codes locally while reading.
 
 #### General AI
 
 1. Explain generative AI, common model types, capabilities, limitations, useful applications, and decisions that should remain human-controlled ([Generative AI in a Nutshell](https://www.youtube.com/watch?v=2IK3DFHRFfw))
-2. Explain in plain language how a large language model generates a response and why that response can be wrong ([Large Language Models](https://www.youtube.com/watch?v=osKyvYJ3PRM), [LLM Deep Dive](https://www.youtube.com/watch?v=7xTGNNLPyMI))
-3. Explain how hallucinations can produce fluent but false or unsupported answers, verify a model answer against a known fact or inspectable source, and explain why a person remains responsible for using the result ([Hallucinations @ 01:20:44](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=4844s), [Testing Known Answers @ 01:26:09](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=5169s), [Human Responsibility @ 03:09:21](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=11361s))
+2. Watch [Large Language Models](https://www.youtube.com/watch?v=osKyvYJ3PRM) as a short introduction, then [LLM Deep Dive](https://www.youtube.com/watch?v=7xTGNNLPyMI) in full. Afterwards, explain in plain language:
+    - how a large language model generates a response, and why that response can be wrong
+    - how hallucinations produce fluent but false or unsupported answers
+    - how to check a model answer against a known fact or a source you can inspect
+    - why a person stays responsible for using the result
 
 #### Frontend
 
@@ -33,14 +36,14 @@ In this step, you will write your first C# programs, use Git to track your work,
     1. [Download](https://dotnet.microsoft.com/download) .Net core sdk and install it.
     2. Create your first console app. Walk through [this tutorial](https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
 5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 88.
-6. Register at exercism.io. Join C# track in **practice mode**:
+6. Register at exercism.io. Join C# track in **practice mode**.
 7. Pass these exercises at exercism.io:
-      - Hello world (exercise number 1)
-      - Two Fer  
-      - Leap  
-      - RNA Transcription  
-      - Gigaseconds
-      - interest-is-interesting
+    - Hello world (exercise number 1)
+    - Two Fer  
+    - Leap  
+    - RNA Transcription  
+    - Gigasecond
+    - interest is interesting
 8. Search about *bubble sort* algorithm. Write a program that has a method that receives a list of numbers and returns a sorted equivalent list. The method should be the bubble sort algorithm.
 9. **Create an AI Foundations Pack** <!-- bc: 01-T1 -->
     - **Goal:** Document the AI concepts, verification habits, and human responsibility that will guide the project.

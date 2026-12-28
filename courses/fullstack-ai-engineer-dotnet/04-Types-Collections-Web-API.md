@@ -22,8 +22,8 @@ Learn how .NET types are packaged and distributed, work with common .NET types, 
 #### ASP.NET Core
 
 1. Identify the purpose, project structure, and development workflow of ASP.NET Core ([Book: Chapter 1](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-1), [.NET 10 course](https://www.youtube.com/watch?v=YbRe4iIVYJk))
-2. Explain application startup and create a first running web application ([Book: Chapter 2](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-2), [Book: Chapter 3](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-3), [First application @ 06:40](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=400s), [ASP.NET Core setup @ 02:02](https://www.youtube.com/watch?v=38GNKtclDdE&t=122s))
-3. Trace a request through the middleware pipeline and explain why middleware order changes behavior ([Book: Chapter 4](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-4), [Microsoft: Middleware](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-10.0))
+2. Explore application startup and create a first running web application ([Book: Chapter 2](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-2), [Book: Chapter 3](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-3), [First application @ 06:40](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=400s), [ASP.NET Core setup @ 02:02](https://www.youtube.com/watch?v=38GNKtclDdE&t=122s))
+3. Trace a request through the middleware pipeline and explore why middleware order changes behavior ([Book: Chapter 4](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-4), [Microsoft: Middleware](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-10.0))
 4. Create JSON endpoints with route handlers, status codes, and typed results using Minimal APIs ([Book: Chapter 5](https://livebook.manning.com/book/asp-net-core-in-action-third-edition/chapter-5), [Minimal APIs @ 36:12](https://www.youtube.com/watch?v=YbRe4iIVYJk&t=2172s), [Minimal API responses and `TypedResults`](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/responses?view=aspnetcore-10.0))
 
 ### Tasks  <!-- omit in toc -->
@@ -33,19 +33,19 @@ Learn how .NET types are packaged and distributed, work with common .NET types, 
 3. Search for some more advanced collections available in BCL, name 3 of them and a little description about them.
 4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 244.
 5. Pass these exercises at exercism.io:
-  - High Scores
-  - Resistor Color
-  - Nucleotide Count
-  - Robot Name
-  - Parsing Log Files
-  - Squeaky Clean
-  - Roll the Die
-  - International Calling Connoisseur
+    - High Scores
+    - Resistor Color
+    - Nucleotide Count
+    - Robot Name
+    - Parsing Log Files
+    - Squeaky Clean
+    - Roll the Die
+    - International Calling Connoisseur
 6. **Mini Project - Task Management System**  
-  - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
+    - **Project Overview:** In this mini-project, you will develop a Task Management System using C# collections. You’ll manage tasks using `List<T>`, `Dictionary<TKey, TValue>`, and `Queue<T>` collections. The system should allow adding, removing, editing, and categorizing tasks.
 7. **Start Your Own Project (Part B)** <!-- bc: 01-T2-b -->
    - **Goal:** Complete the first vertical slice of the product with a running backend.
-   - **Deliverable:** A running ASP.NET Core application and an information endpoint in the portfolio repository.
+   - **Deliverable:** A running ASP.NET Core application and an information endpoint in your project repository.
    - **Requirements:**
      - Add an endpoint that returns the product name, purpose, and current version as JSON.
      - Add run instructions to the project README.

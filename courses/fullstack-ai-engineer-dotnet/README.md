@@ -30,6 +30,27 @@ Steps 1–3 focus on C# while you start your product with AI research, content, 
 **The Personal Project.** From Step 1 to the capstone in Step 14, you build and improve one application. Stick with a single product domain for the whole course: a learning tool, research assistant, content workspace, or project assistant all work well. If you'd prefer something else, get your technical mentor's approval first. Keep the application in one GitHub repository, and in every step share a link to the commit that contains the step's work.
  
 **Tasks with acceptance criteria.** Tasks adapted from the CrystaCode bootcamp list a **Goal**, a **Deliverable**, **Requirements**, objective **Acceptance criteria**, and the **Submission** evidence to share. Such a task is complete when every acceptance criterion is met.
+
+## TypingClub Progress
+
+Complete every TypingClub.com lesson with **5 stars** through the target for each step:
+
+| Step | Lesson target |
+|---:|---:|
+| 1 | 88 |
+| 2 | 137 |
+| 3 | 202 |
+| 4 | 244 |
+| 5 | 285 |
+| 6 | 357 |
+| 7 | 372 |
+| 8 | 388 |
+| 9 | 403 |
+| 10 | 418 |
+| 11 | 429 |
+| 12 | 445 |
+| 13 | 460 |
+| 14 | 475 |
  
 ## Using AI in This Course
  

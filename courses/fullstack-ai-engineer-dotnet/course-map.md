@@ -12,6 +12,7 @@ Bootcamp tasks are written as `NN-Tm`: task *m* of bootcamp step *NN*. A task sp
 ## Contents <!-- omit in toc -->
  
 - [Steps](#steps)
+- [TypingClub Progress](#typingclub-progress)
 - [Bootcamp Outcomes](#bootcamp-outcomes)
 - [C# Course Steps](#c-course-steps)
 - [Adaptation Log](#adaptation-log)
@@ -31,15 +32,36 @@ Program tasks follow the step number, exactly as in the C#, Web, and Machine Lea
 | [Step 4](04-Types-Collections-Web-API.md): Common .NET Types, Collections, and the First Web API | Step 4 (*C# 15* ch. 7–8, collections, covariance and contravariance) | General AI (02); ASP.NET Core (01, 02) | `01-T2-b` Start your own project (Part B); `02-T1` Build a Source-Grounded Prompt and Assistant Lab; `02-T2-b` Add a Styled Minimal API Slice (Part B) | Mentor Training: Coaching 1, 2; TypingClub 244 |
 | [Step 5](05-Files-Serialization-Blazor.md): Files, Serialization, and the First Blazor App | Step 5 (*C# 15* ch. 9) | General AI (07); ASP.NET Core (03); Frontend (03); Blazor (03) | `07-T1` Create a Reviewed Product Visual; `03-T2` Build a Navigable and Validated Product Shell | Onboarding; Mentor Training: Coaching 3, 4; TypingClub 285 |
 | [Step 6](06-EF-Core-LINQ-Components.md): Entity Framework Core, LINQ, and Component Architecture | Step 6 (*C# 15* ch. 10–11) | General AI (04); ASP.NET Core (04); Frontend (04); Blazor (04) | `04-T1` Build and Evaluate a Prompt Tool; `04-T2` Create the Configurable Component Shell | Mentor Training: Coaching 5, 6; TypingClub 357; TA Level 2 |
-| [Step 7](07-Object-Lifetime-Memory-Persistence.md): Object Lifetime, Memory Management, and Persistent Applications | Step 7 (object lifetime, garbage collection, memory leaks); nullable reference type tasks from an earlier version of the C# course | General AI (05); ASP.NET Core (05); Frontend (05); Blazor (05) | `05-T1` Specify and Test a Bounded AI Loop; `05-T2` Build the Persistent Responsive Feature | Mentor Training: Coaching 7, 8; TypingClub 418 |
-| [Step 8](08-Delegates-Lambdas-Controllers-Identity.md): Delegates, Lambdas, Controllers, and Identity | Step 8 (*C# 12* ch. 9) | ASP.NET Core (06, 07); Blazor (06, 07) | `06-T2` Build an Efficient Content Management Slice; `07-T2` Build a Secured Navigable Experience | Mentor Training: Coaching 9, 10; TypingClub 460 |
-| [Step 9](09-Multithreading-Async-First-AI-Feature.md): Multithreading, Async Programming, and the First AI Feature | Step 9 (*C# 12* ch. 16–17, async and await, thread synchronization) | General AI (08); ASP.NET Core (08); Blazor (08); .NET AI (08) | `08-T1` Present the Product Story; `08-T2` Build a Validated and Observable Editing Flow; `08-T3` Add the First AI Capability | Mentor Training: Coaching 11, 12; TypingClub 491; TA Level 3 |
+| [Step 7](07-Object-Lifetime-Memory-Persistence.md): Object Lifetime, Memory Management, and Persistent Applications | Step 7 (object lifetime, garbage collection, memory leaks); nullable reference type tasks from an earlier version of the C# course | General AI (05); ASP.NET Core (05); Frontend (05); Blazor (05) | `05-T1` Specify and Test a Bounded AI Loop; `05-T2` Build the Persistent Responsive Feature | Mentor Training: Coaching 7, 8; TypingClub 372 |
+| [Step 8](08-Delegates-Lambdas-Controllers-Identity.md): Delegates, Lambdas, Controllers, and Identity | Step 8 (*C# 12* ch. 9) | ASP.NET Core (06, 07); Blazor (06, 07) | `06-T2` Build an Efficient Content Management Slice; `07-T2` Build a Secured Navigable Experience | Mentor Training: Coaching 9, 10; TypingClub 388 |
+| [Step 9](09-Multithreading-Async-First-AI-Feature.md): Multithreading, Async Programming, and the First AI Feature | Step 9 (*C# 12* ch. 16–17, async and await, thread synchronization) | General AI (08); ASP.NET Core (08); Blazor (08); .NET AI (08) | `08-T1` Present the Product Story; `08-T2` Build a Validated and Observable Editing Flow; `08-T3` Add the First AI Capability | Mentor Training: Coaching 11, 12; TypingClub 403; TA Level 3 |
 | [Step 10](10-Agent-Assisted-Integration.md): Agent-Assisted Integration | None | General AI (09); ASP.NET Core (09); Blazor (09); .NET AI (09) | `09-T1` Establish the Agent Development Contract; `09-T2` Build the Integration Feature; `09-T3` Run the First Product Agent | TypingClub 418 |
 | [Step 11](11-Reliable-Automated-Workflows.md): Reliable and Automated Workflows | None | General AI (10); ASP.NET Core (10); Blazor (10); .NET AI (10) | `10-T1` Build a Recoverable AI Workflow; `10-T2` Build the Reliability Suite; `10-T3` Compare AI-Assisted IDE Workflows | TypingClub 429 |
-| [Step 12](12-Agent-Tools-Skills-Coordination.md): Agent Tools, Skills, and Coordination | None | .NET AI (11) | `11-T1` Give the Product Agent Tools; `11-T2` Package a Reusable Agent Skill; `11-T3` Coordinate a Multi-Agent Workflow | None |
-| [Step 13](13-Production-AI-Applications.md): Production AI Applications | None | General AI (12); ASP.NET Core (12); Blazor (12); .NET AI (12) | `12-T1` Approve the Production AI Architecture; `12-T2` Orchestrate and Harden the Application; `12-T3` Add the Generative Interface | None |
-| [Step 14](14-Integrated-Capstone.md): Integrated Capstone | None | Capstone Review (13) | `13-T1` Complete the Capstone Release; `13-T2` Assemble the Evidence Portfolio; `13-T3` Demonstrate and Defend the Product | None |
- 
+| [Step 12](12-Agent-Tools-Skills-Coordination.md): Agent Tools, Skills, and Coordination | None | .NET AI (11) | `11-T1` Give the Product Agent Tools; `11-T2` Package a Reusable Agent Skill; `11-T3` Coordinate a Multi-Agent Workflow | TypingClub 445 |
+| [Step 13](13-Production-AI-Applications.md): Production AI Applications | None | General AI (12); ASP.NET Core (12); Blazor (12); .NET AI (12) | `12-T1` Approve the Production AI Architecture; `12-T2` Orchestrate and Harden the Application; `12-T3` Add the Generative Interface | TypingClub 460 |
+| [Step 14](14-Integrated-Capstone.md): Integrated Capstone | None | Capstone Review (13) | `13-T1` Complete the Capstone Release; `13-T2` Assemble the Evidence Portfolio; `13-T3` Demonstrate and Defend the Product | TypingClub 475 |
+
+## TypingClub Progress
+
+Complete every TypingClub.com lesson with **5 stars** through the target for each step:
+
+| Step | Lesson target |
+|---:|---:|
+| 1 | 88 |
+| 2 | 137 |
+| 3 | 202 |
+| 4 | 244 |
+| 5 | 285 |
+| 6 | 357 |
+| 7 | 372 |
+| 8 | 388 |
+| 9 | 403 |
+| 10 | 418 |
+| 11 | 429 |
+| 12 | 445 |
+| 13 | 460 |
+| 14 | 475 |
+
 ## Bootcamp Outcomes
  
 Every outcome of the bootcamp's [coverage map](https://github.com/CrystaCode/full-stack-ai-bootcamp/blob/2f4c6772d73200b92b54bfad65609e5df16b7368/design/course-map.md) has exactly one primary step in this course.
@@ -220,7 +242,7 @@ The self-learning stage is about 9 months at 25–30 hours a week, which leaves 
 | [Step 9](09-Multithreading-Async-First-AI-Feature.md) | 5 | 10 (1 optional) | 3 | 1 | 0 | 3 | 11 | 12 |
 | [Step 10](10-Agent-Assisted-Integration.md) | 0 | 11 (3 optional) | 1 | 0 | 0 | 3 | 12 | 7 |
 | [Step 11](11-Reliable-Automated-Workflows.md) | 0 | 12 (2 optional) | 3 | 0 | 0 | 3 | 11 | 7 |
-| [Step 12](12-Agent-Tools-Skills-Coordination.md) | 0 | 7 (0 optional) | 0 | 0 | 0 | 3 | 11 | 6 |
-| [Step 13](13-Production-AI-Applications.md) | 0 | 10 (0 optional) | 3 | 0 | 0 | 3 | 13 | 6 |
-| [Step 14](14-Integrated-Capstone.md) | 0 | 4 (0 optional) | 0 | 0 | 0 | 3 | 12 | 6 |
+| [Step 12](12-Agent-Tools-Skills-Coordination.md) | 0 | 7 (0 optional) | 0 | 0 | 0 | 3 | 11 | 7 |
+| [Step 13](13-Production-AI-Applications.md) | 0 | 10 (0 optional) | 3 | 0 | 0 | 3 | 13 | 7 |
+| [Step 14](14-Integrated-Capstone.md) | 0 | 4 (0 optional) | 0 | 0 | 0 | 3 | 12 | 7 |
  

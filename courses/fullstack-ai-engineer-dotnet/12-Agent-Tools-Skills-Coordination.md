@@ -18,7 +18,8 @@ Turn the first product agent into an actor: agents call controlled tools, packag
 
 ### Tasks  <!-- omit in toc -->
 
-1. **Give the Product Agent Tools** <!-- bc: 11-T1 -->
+1. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 445.
+2. **Give the Product Agent Tools** <!-- bc: 11-T1 -->
    - **Goal:** Let the agent complete real product work through a least-privilege tool set.
    - **Deliverable:** Tool-enabled agent, tool contracts, one MCP or externally exposed tool with justification, evaluation cases, and an observable decision trace.
    - **Requirements:**
@@ -33,7 +34,7 @@ Turn the first product agent into an actor: agents call controlled tools, packag
      - [ ] The decision trace records tool-selection rationale, calls, results, and failures for each run without exposing secrets or private chain-of-thought.
    - **Submission:**
      - Tool contracts, approval path documentation, and decision traces.
-2. **Package a Reusable Agent Skill** <!-- bc: 11-T2 -->
+3. **Package a Reusable Agent Skill** <!-- bc: 11-T2 -->
    - **Goal:** Capture one product capability as a reusable, documented agent skill.
    - **Deliverable:** Version-pinned Agent Skills configuration, a packaged skill with instructions and resources, usage examples, and a comparison of agent behavior with and without the skill.
    - **Requirements:**
@@ -46,7 +47,7 @@ Turn the first product agent into an actor: agents call controlled tools, packag
      - [ ] Skill content contains no secrets or private user data.
    - **Submission:**
      - Packaged skill and with-and-without comparison.
-3. **Coordinate a Multi-Agent Workflow** <!-- bc: 11-T3 -->
+4. **Coordinate a Multi-Agent Workflow** <!-- bc: 11-T3 -->
    - **Goal:** Decompose one product scenario across specialized cooperating agents.
    - **Deliverable:** Multi-agent orchestration, structured output contracts between agents, a full run transcript, and an explanation of each agent's decisions.
    - **Requirements:**
@@ -61,7 +62,7 @@ Turn the first product agent into an actor: agents call controlled tools, packag
      - [ ] The explanation identifies at least one way the design can fail and how that failure is handled.
    - **Submission:**
      - Multi-agent orchestration, run transcript, and decision explanation.
-4. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-5. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+5. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+6. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-6. Hold your live presentation on LinkedIn.
+7. Hold your live presentation on LinkedIn.

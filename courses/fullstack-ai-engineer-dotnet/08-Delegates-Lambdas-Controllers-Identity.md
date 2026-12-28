@@ -29,7 +29,7 @@ Learn how delegates, lambdas, and events let you pass behavior as data and respo
 
 1. As part of the **Mentor Training** path, watch the **ninth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1lBqfqw7Th-zyc3XherR2GLCK3HtK2VaK). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **tenth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1_uRxg9mzKYycKT05O93r0-9Lh2McLjSb). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
-3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 460.
+3. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 388.
 4. Exercism:
     - Accumulate
     - Strain

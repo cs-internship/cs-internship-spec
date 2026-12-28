@@ -32,7 +32,7 @@ Learn how to build your own types with object-oriented programming: design class
     -  Remote Control Competition
     -  Wizards and Warriors
     - Secure Munchester United
-5. Project: Create a simple library system to store and manage different types of library items (e.g., books, magazines, DVDs). (This project will help you understand and work with generics in C#)
+5. Mini project: Create a simple library system to store and manage different types of library items (e.g., books, magazines, DVDs). (This project will help you understand and work with generics in C#)
     - Your project should have the following components:
     - `LibraryItem<T>`: A generic class representing an item in the library.
     - `Library`: A class containing a generic method to add items to a collection.

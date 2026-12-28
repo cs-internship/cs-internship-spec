@@ -40,7 +40,7 @@ Program tasks follow the step number, exactly as in the C#, Web, and Machine Lea
 | [Step 12](12-Agent-Tools-Skills-Coordination.md): Agent Tools, Skills, and Coordination | None | .NET AI (11) | `11-T1` Give the Product Agent Tools; `11-T2` Package a Reusable Agent Skill; `11-T3` Coordinate a Multi-Agent Workflow | TypingClub 445 |
 | [Step 13](13-Production-AI-Applications.md): Production AI Applications | None | General AI (12); ASP.NET Core (12); Blazor (12); .NET AI (12) | `12-T1` Approve the Production AI Architecture; `12-T2` Orchestrate and Harden the Application; `12-T3` Add the Generative Interface | TypingClub 460 |
 | [Step 14](14-Integrated-Capstone.md): Integrated Capstone | None | Capstone Review (13) | `13-T1` Complete the Capstone Release; `13-T2` Assemble the Evidence Portfolio; `13-T3` Demonstrate and Defend the Product | TypingClub 475 |
- 
+
 ## TypingClub Progress
 
 Complete every TypingClub.com lesson with **5 stars** through the target for each step:

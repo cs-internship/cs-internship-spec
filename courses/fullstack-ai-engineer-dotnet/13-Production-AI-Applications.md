@@ -30,7 +30,8 @@ Prepare your own project for real operation by evaluating its AI opportunities, 
 
 ### Tasks  <!-- omit in toc -->
 
-1. **Approve the Production AI Architecture** <!-- bc: 12-T1 -->
+1. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 460.
+2. **Approve the Production AI Architecture** <!-- bc: 12-T1 -->
    - **Goal:** Make evidence-based decisions about AI, UI, security, and operational boundaries.
    - **Deliverable:** AI opportunity map, architecture decision record, threat and failure review, evaluation plan, and non-AI fallbacks.
    - **Requirements:**
@@ -46,7 +47,7 @@ Prepare your own project for real operation by evaluating its AI opportunities, 
      - [ ] Every critical AI path has a safe fallback or controlled failure.
    - **Submission:**
      - Opportunity map and architecture decision record.
-2. **Orchestrate and Harden the Application** <!-- bc: 12-T2 -->
+3. **Orchestrate and Harden the Application** <!-- bc: 12-T2 -->
    - **Goal:** Make all application resources repeatable, observable, and suitable for deployment.
    - **Deliverable:** Aspire AppHost, health checks, secure configuration, date-pinned AI package review, publish instructions, rollback procedure, and production-readiness checklist.
    - **Requirements:**
@@ -64,7 +65,7 @@ Prepare your own project for real operation by evaluating its AI opportunities, 
    - **Submission:**
      - Production-readiness, security, and package review checklist.
      - AppHost and deployment evidence.
-3. **Add the Generative Interface** <!-- bc: 12-T3 -->
+4. **Add the Generative Interface** <!-- bc: 12-T3 -->
    - **Goal:** Implement the approved generative UI interaction on top of the existing agents within the documented safety boundaries.
    - **Deliverable:** Generative UI component, agent connection, protocol usage or justification, evaluation cases, and fallback behavior.
    - **Requirements:**
@@ -80,7 +81,7 @@ Prepare your own project for real operation by evaluating its AI opportunities, 
      - [ ] Evaluation results meet the thresholds defined in the architecture task.
    - **Submission:**
      - Generative UI evaluation results.
-4. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-5. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+5. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+6. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-6. Hold your live presentation on LinkedIn.
+7. Hold your live presentation on LinkedIn.

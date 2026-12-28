@@ -41,7 +41,7 @@ Learn how to run work in parallel, synchronize threads safely, and write asynchr
 1. As part of the **Mentor Training** path, watch the **eleventh** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1MnqRETVZgXRqUUYlCsiEs1SNUVSTkgyV). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 2. As part of the **Mentor Training** path, watch the **twelfth** of the twelve videos in the **Coaching** course using [this link](https://drive.google.com/drive/folders/1rF1CBqvjDmeV4_AW1HH1BCxsPZdbFz9L). To complete this task, please follow the instructions provided on [this page](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Attending%20Mentoring%20Workshops%20--%20fa.md).
 3. [Improve App Responsiveness: A Guide to C# Async/Await](https://www.youtube.com/watch?v=2moh18sh5p4)
-4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 491.
+4. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 403.
 5. Exercism :
    - Parallel Letter Frequency 
 6. **Present the Product Story** <!-- bc: 08-T1 -->

@@ -40,7 +40,7 @@ Learn how .NET manages object lifetime and memory, how garbage collection works,
     - Object Relational Mapping 
     - Orm in One Go 
 4. Look for some famous memory leak inspection tools. Name them and a little comparison of their features.
-5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 418.
+5. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 372.
 6. Find and introduce 2 blog posts about how people experienced upgrading their projects to support nullable reference types.
 7. In your opinion, what's the biggest challenge in upgrading a project to nullable reference types?
 8. Find and introduce 2 libraries on GitHub which have enabled nullable reference types.

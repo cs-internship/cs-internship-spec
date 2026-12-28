@@ -16,7 +16,8 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
 
 ### Tasks  <!-- omit in toc -->
 
-1. **Complete the Capstone Release** <!-- bc: 13-T1 -->
+1. Pass all lessons on TypingClub.com **with 5 stars** up to lesson 475.
+2. **Complete the Capstone Release** <!-- bc: 13-T1 -->
    - **Goal:** Produce a stable, reviewable release of the integrated your own project.
    - **Deliverable:** Versioned source code, release notes, deployment instructions, architecture documentation, database setup, automated checks, and a known-limitations list.
    - **Requirements:**
@@ -31,7 +32,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
      - [ ] Known limitations and fallback behavior are visible to reviewers.
    - **Submission:**
      - Link to the identified capstone revision and release documentation.
-2. **Assemble the Evidence Portfolio** <!-- bc: 13-T2 -->
+3. **Assemble the Evidence Portfolio** <!-- bc: 13-T2 -->
    - **Goal:** Make the learning process, AI assistance, verification, and human judgment auditable.
    - **Deliverable:** Portfolio index linking the research brief, learning artifact, prompt and context records, content and visual artifacts, architecture decisions, source code, tests, evaluations, corrections, and human-controlled decisions.
    - **Requirements:**
@@ -45,7 +46,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
      - [ ] A reviewer can identify where human approval controls product state.
    - **Submission:**
      - Portfolio evidence index.
-3. **Demonstrate and Defend the Product** <!-- bc: 13-T3 -->
+4. **Demonstrate and Defend the Product** <!-- bc: 13-T3 -->
    - **Goal:** Present the product as a working system and defend its technical, verification, and human-accountability decisions.
    - **Deliverable:** Live or recorded demonstration, concise presentation, question-and-answer notes, retrospective, and prioritized next-step list.
    - **Requirements:**
@@ -60,7 +61,7 @@ Complete, evaluate, demonstrate, and reflect on the full-stack AI product and th
    - **Submission:**
      - Demonstration recording or presentation details.
      - Retrospective and prioritized next-step list.
-4. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
-5. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
+5. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback.
+6. At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.  
    For more details about the live presentation, please check ["Delivering an Online Presentation"](https://github.com/cs-internship/cs-internship-spec/blob/master/processes/Intern%20documents/Delivering%20an%20Online%20Presentation%20--%20fa.md).
-6. Hold your live presentation on LinkedIn.
+7. Hold your live presentation on LinkedIn.
